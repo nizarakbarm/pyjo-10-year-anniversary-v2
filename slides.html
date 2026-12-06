@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="id" data-theme="tech" style="--bg:#f3f6f4;--fg:#15232e;--muted:#617179;--accent:#e84a7f;--good:#218c74;--warn:#c84b4b;--card:#fff;--line:#c9d5d3;--fs:24px;--lh:1.4;--sans:'Avenir Next','PingFang TC','Hiragino Sans','Noto Sans CJK TC',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15232e">
+<title>Tips & Trik Tembus CFP PyCon Internasional — PyJo 10 Tahun</title>
+<style>
+:root{--gold:#f2b84b;--river:#4b8bbe;--ink:#15232e;--w:1280px;--h:720px}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+html{background:#080d12}body{background:#080d12;color:var(--fg);font-family:var(--sans);font-size:var(--fs);line-height:var(--lh);overflow:hidden;-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation}button{font:inherit}.slide{position:absolute;inset:0;margin:auto;width:var(--w);height:var(--h);background:var(--bg);padding:52px 58px 42px;display:none;flex-direction:column;gap:16px;overflow:hidden;transform-origin:center}.slide.active{display:flex}.slide.center{align-items:center;justify-content:center;text-align:center}.slide.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.slide.editorial{justify-content:flex-end;align-items:flex-start}.slide.editorial h1,.slide.editorial h2{font-size:68px;line-height:1.05;letter-spacing:-.035em;max-width:950px}.slide.dark{background:var(--ink);color:#f3f6f4}.slide.gold{background:#fff7e5}.slide.river{background:#edf5f7}
+h1{font-size:62px;line-height:1.06;letter-spacing:-.035em;text-wrap:balance}h2{font-size:38px;line-height:1.12;color:var(--accent);letter-spacing:-.025em;text-wrap:balance}h3{font-size:24px;line-height:1.25}p{max-width:1100px}.dark h2{color:#ff79a4}.muted{color:var(--muted)}.dark .muted{color:#a9b9be}.good{color:var(--good)}.warn{color:var(--warn)}.gold-text{color:var(--gold)}.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.small{font-size:17px}.big{font-size:34px;font-weight:650;line-height:1.25}.overline{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.city{position:absolute;right:30px;top:44px;writing-mode:vertical-rl;font-size:17px;letter-spacing:.22em;color:var(--muted)}.dark .city{color:#9eb0b6}.kicker{display:flex;align-items:center;gap:12px;font-size:17px;color:var(--muted)}.kicker:before{content:"";width:36px;height:4px;background:var(--accent)}ul{padding-left:1.1em}li{margin:.28em 0}.rule{height:1px;background:var(--line);width:100%}.dark .rule{background:#40515a}.row{display:flex;gap:26px;align-items:center;flex:1;min-height:0}.row>*{flex:1;min-width:0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.panel{border-left:4px solid var(--accent);padding:14px 18px;background:#fff}.dark .panel{background:#20323d}.panel.mint{border-color:var(--good)}.panel.amber{border-color:var(--gold)}.panel.red{border-color:var(--warn)}.detail-strip{min-height:82px;padding:14px 18px;border-top:1px solid var(--line);font-size:19px;background:rgba(255,255,255,.58)}.detail-strip p+p{margin-top:4px}.dark .detail-strip{background:#20323d;border-color:#40515a}.spacer{flex:1}.center-text{text-align:center}.caption-note{font-size:16px;color:var(--muted)}
+.btn,.choice,.route-stop,.board-row{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:10px 16px;cursor:pointer;text-align:left;transition:transform .16s,background-color .16s,border-color .16s}.btn:hover,.choice:hover,.route-stop:hover,.board-row:hover{border-color:var(--accent);transform:translateY(-2px)}.btn[aria-pressed=true],.choice[aria-pressed=true],.route-stop[aria-pressed=true],.board-row[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.dark .btn,.dark .choice{background:#20323d;color:#fff;border-color:#52656e}.dark .btn[aria-pressed=true],.dark .choice[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.button-row{display:flex;gap:12px;flex-wrap:wrap}.button-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.button-grid .choice{text-align:center;font-size:17px;padding:10px}.inline-link{color:inherit;text-underline-offset:4px}.inline-link:hover{color:var(--accent)}
+.slide.active .a{animation:fadeUp .32s ease both}.a:nth-child(2){animation-delay:.06s}.a:nth-child(3){animation-delay:.12s}.a:nth-child(4){animation-delay:.18s}@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.title-route{position:relative;height:210px;width:490px;margin:22px auto 0}.title-route svg{width:100%;height:100%}.title-route .route{stroke-dasharray:700;animation:draw 1.2s ease forwards}@keyframes draw{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}.title-cities{display:flex;justify-content:space-between;margin-top:-32px;font-size:17px}.title-cities b{display:block;font-size:22px}.title-cities span{color:#a9b9be}.clock-wrap{display:grid;gap:24px;margin:20px 0}.clock-line{display:grid;grid-template-columns:210px 1fr 110px;gap:18px;align-items:center}.track{height:12px;background:#d4dfdd;position:relative;border-radius:8px}.track:after{content:"";position:absolute;inset:0 auto 0 0;width:var(--fill,75%);background:var(--accent);border-radius:8px}.research .track:after{background:var(--good)}.clock-state{font-size:18px;font-weight:650}.slide[data-state=closed] .deadline .track:after{width:42%;background:var(--warn)}.slide[data-state=closed] .deadline .clock-state{color:var(--warn)}[data-state-text]{display:none}.slide[data-state=open] [data-state-text=open],.slide[data-state=closed] [data-state-text=closed]{display:block}
+.timetable{display:grid;grid-template-columns:150px 1fr;gap:10px 18px;margin-top:14px}.timetable .time{font-family:var(--mono);font-size:18px;color:var(--muted)}.class-block{background:#e4ecea;border-left:4px solid var(--muted);padding:12px 16px}.research-block{background:#e2f1eb;border-left:4px solid var(--good);padding:12px 16px}.gate{display:grid;grid-template-columns:1fr 120px 1fr;gap:18px;align-items:center;flex:1}.gate-node{padding:28px 22px;border:2px solid var(--line);text-align:center;min-height:190px;display:grid;place-content:center;gap:8px}.gate-node.ready{border-color:var(--good)}.gate-node.wait{border-color:var(--gold)}.gate-arrow{font-size:46px;text-align:center;color:var(--muted)}.slide[data-state=ready] .wait{opacity:.35}.slide[data-state=wishlist] .ready{opacity:.35}.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:center;margin:38px 0}.loop-node{position:relative;padding:24px 14px;border:0;border-top:5px solid var(--muted);background:#fff;text-align:center;font:inherit;color:var(--fg);cursor:pointer;transition:border-color .16s,transform .16s}.loop-node:hover{border-color:var(--accent)}.loop-node:not(:last-child):after{content:"→";position:absolute;right:-25px;top:30px;color:var(--muted)}.slide[data-state=research] .loop-node[data-step=research],.slide[data-state=review] .loop-node[data-step=review],.slide[data-state=submit] .loop-node[data-step=submit],.slide[data-state=wishlist] .loop-node[data-step=wishlist]{border-color:var(--accent);transform:translateY(-6px)}
+.board-head,.board-row{display:grid;grid-template-columns:180px 1fr 180px;gap:18px;align-items:center;width:100%}.board-head{font-size:14px;color:var(--muted);padding:0 16px 6px}.board-row{padding:9px 16px;font-size:18px}.board-row span:last-child{font-weight:650}.board-list{display:grid;gap:7px}.lens-detail{min-height:150px}.chart{display:grid;gap:22px;margin:24px 0}.hbar{display:grid;grid-template-columns:150px 1fr 130px;gap:16px;align-items:center}.hbar-track{height:54px;background:#dce6e3;position:relative}.hbar-fill{height:100%;width:var(--w);background:var(--accent)}.hbar.pbpf .hbar-fill{background:var(--good)}.hbar-value{font-family:var(--mono);font-size:24px;font-weight:700}.axis{display:flex;justify-content:space-between;margin-left:166px;width:calc(100% - 312px);font-size:14px;color:var(--muted)}.route-map{display:grid;grid-template-columns:240px 100px 1fr;gap:20px;align-items:center;margin:24px 0}.topic-node{background:var(--ink);color:#fff;padding:28px 20px;font-family:var(--mono)}.route-lines{font-size:40px;color:var(--accent)}.route-dests{display:grid;gap:14px}.route-dests .choice{font-size:20px}.route-stops{display:flex;gap:8px}.route-stop{flex:1;text-align:center;padding:14px 8px;font-size:17px}.route-stop b{display:block;font-size:22px}.proof{position:relative}.proof .shared{position:absolute;left:calc(50% - 80px);top:-42px;width:160px;text-align:center;background:var(--ink);color:#fff;padding:8px;font-family:var(--mono);font-size:15px}.proof-col{padding:28px 24px 20px;border-top:5px solid var(--accent)}.proof-col.tw{border-color:var(--gold)}
+.memory{padding:0;background:var(--ink);color:#fff}.memory-art{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}.memory-art img{width:100%;height:100%;object-fit:contain}.memory-caption{padding:22px 42px 24px;background:#101c24;border-top:3px solid var(--accent)}.memory-caption h2{color:#fff;font-size:30px}.memory-caption p{font-size:18px;color:#b9c8cd;margin-top:4px}.memory svg{width:100%;height:100%}.acceptance{background:#fff}.session{background:#f7f7f7}.wall-art{position:relative;padding:16px;background:#0b1822}.wall-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:1fr;gap:8px;height:100%}.wall-item{padding:0;border:1px solid #2b3f4a;border-radius:4px;overflow:hidden;background:#111;cursor:pointer;transition:border-color .16s,transform .16s}.wall-item:hover{border-color:var(--gold);transform:scale(1.03)}.wall-item[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}.wall-item img{width:100%;height:100%;object-fit:cover;display:block}.wall-focus{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(5,12,18,.96);padding:28px}.wall-focus img{max-width:86%;max-height:76%;object-fit:contain;border:1px solid #52656e;background:#111}.wall-focus p{color:#dbe6ea;font-size:18px}.wall-focus .wall-key{color:#93a4bb;font-size:14px}.question-box{min-height:112px;display:grid;align-content:center}.questions{columns:2;column-gap:36px;padding-left:24px;font-size:18px}.questions li{break-inside:avoid;margin:0 0 12px}.appendix-tag{font-size:15px;color:var(--muted)}.schema{font-family:var(--mono);font-size:19px;line-height:1.7;background:var(--ink);color:#e8f0f2;padding:24px}.takeaway{font-size:44px;line-height:1.2;max-width:960px}.notes{display:none}
+.osc{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:2px;padding:4px;border-radius:8px;background:rgba(20,20,20,.94);border:1px solid #35434f;box-shadow:0 6px 20px rgba(0,0,0,.45);font-family:var(--sans);opacity:0;pointer-events:none;transition:opacity .25s}.osc[aria-hidden=false]{opacity:1;pointer-events:auto}.osc button{font:600 12px/1 var(--sans);color:#dfe7ef;background:transparent;border:0;border-radius:5px;padding:7px 10px;cursor:pointer;white-space:nowrap}.osc button:hover:not(:disabled){background:#2b3a4d}.osc button:disabled{opacity:.35;cursor:default}.osc button.exit{color:var(--gold)}.osc [data-osc=page]{font:600 12px/1 var(--mono);color:#93a4bb;padding:0 8px;white-space:nowrap}
+.overview{position:fixed;inset:0;z-index:39;background:rgba(10,12,16,.97);display:none;overflow:auto;padding:26px}.overview[aria-hidden=false]{display:block}.ov-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.ov-cell{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;cursor:pointer;border:2px solid transparent;background:#000}.ov-cell:hover{border-color:#5b6b80}.ov-cell.on{border-color:var(--accent)}.ov-frame{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:top left}.ov-frame .slide{position:absolute!important;inset:0;display:flex!important;transform:none!important;animation:none!important}.ov-cell .ov-num{position:absolute;left:6px;bottom:5px;z-index:3;font:700 11px/1 var(--mono);color:#fff;background:rgba(0,0,0,.7);padding:3px 6px;border-radius:4px}
+.screenpick{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:rgba(10,12,16,.9)}.screenpick[hidden]{display:none}.sp-inner{display:flex;flex-direction:column;gap:6px;min-width:340px;padding:18px;border-radius:10px;background:#16202b;border:1px solid #35434f;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans);color:#dfe7ef}.sp-inner p{margin:0 0 6px;font:600 13px/1.4 var(--sans);color:#93a4bb}.sp-inner button{font:600 13px/1.3 var(--sans);text-align:left;color:#dfe7ef;background:#1e2a36;border:1px solid #35434f;border-radius:6px;padding:9px 12px;cursor:pointer}.sp-inner button:hover{background:#2b3a4d}.sp-inner button[data-cancel]{background:transparent;color:#93a4bb;border-color:transparent}.sp-hint{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:61;max-width:720px;padding:11px 16px;border-radius:8px;background:#2b1f14;border:1px solid #7a5a2e;color:#f3d9b0;font:600 13px/1.45 var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.55)}
+body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=presenter]>section.slide,body[data-view=presenter]>.route-menu,body[data-view=presenter]>.progress,body[data-view=presenter]>.counter,body[data-view=presenter]>#notes-panel,body[data-view=presenter]>.osc,body[data-view=presenter]>.overview{display:none!important}
+.pv{position:fixed;inset:0;display:grid;grid-template:'current next' minmax(150px,1fr) 'current note' 2fr 'info info' 3em;grid-template-columns:minmax(300px,2fr) minmax(220px,1fr);font-family:var(--sans);font-size:14px;color:#e6edf3}.pv-current{grid-area:current;position:relative;overflow:hidden;background:#111;border-right:1px solid #2b3a4d}.pv-next{grid-area:next;position:relative;overflow:hidden;background:#181818;border-bottom:1px solid #2b3a4d}.pv-note{grid-area:note;position:relative;overflow:hidden;background:#181818}.pv-note-body{position:absolute;inset:0;margin:14px 18px;overflow:auto;font-size:calc(1em * var(--pv-note-scale,1));line-height:1.5;color:#e6edf3}.pv-info{grid-area:info;display:flex;align-items:center;gap:8px;background:#101820;padding:0 14px}.pv-info button{border:1px solid #35434f;background:#1e2a36;color:#dfe7ef;border-radius:5px;padding:5px 10px;cursor:pointer}.pv-info button:disabled{opacity:.35;cursor:default}.pv-info .pv-page{font-family:var(--mono)}.pv-clock,.pv-timer{margin-left:12px;font-family:var(--mono);color:#93a4bb}.pv-timer{margin-left:0;cursor:pointer}.pv-frame{position:absolute;width:1280px;height:720px;transform-origin:top left;pointer-events:none}.pv-frame .slide{position:absolute!important;inset:0;display:flex!important;transform:none!important;animation:none!important}.pv-next-empty{display:grid;place-items:center;height:100%;color:#5b6b80}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:20;transition:width .2s}.counter{position:fixed;right:14px;bottom:9px;font-size:13px;color:#89959b;z-index:20}.route-menu{position:fixed;left:12px;top:10px;display:flex;gap:4px;z-index:20}.route-menu a{color:#aebcc2;text-decoration:none;font-size:12px;padding:6px 9px;border-radius:4px}.route-menu a:hover,.route-menu a[aria-current=true]{background:var(--accent);color:#fff}#notes-panel{position:fixed;left:0;right:0;bottom:0;max-height:36vh;overflow:auto;padding:18px 24px;background:#111;color:#ddd;border-top:2px solid var(--accent);font-size:17px;line-height:1.5;transform:translateY(100%);transition:transform .2s;z-index:30}#notes-panel.open{transform:none}#notes-panel b{color:#fff}#notes-panel p{margin:.35em 0}#notes-panel .cue{color:#8fd3ff}
+@media(max-width:700px){.route-menu{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{@page{size:1280px 720px;margin:0}body{background:none;overflow:visible}.slide{position:relative;display:flex!important;transform:none!important;page-break-after:always;break-after:page;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}.slide .a,.a{animation:none!important;opacity:1!important;transform:none!important}.title-route .route{animation:none!important;stroke-dashoffset:0!important}.slide:last-of-type{page-break-after:auto}.progress,.counter,#notes-panel,.notes,.route-menu,.wall-focus,.osc,.overview,.screenpick,.sp-hint{display:none!important}}
+</style>
+</head>
+<body>
+<div class="progress"></div>
+<div class="osc" aria-hidden="false">
+  <button type="button" data-osc="prev" title="Previous slide">Previous slide</button>
+  <span data-osc="page">Page 1 of 27</span>
+  <button type="button" data-osc="next" title="Next slide">Next slide</button>
+  <button type="button" data-osc="fullscreen" title="Toggle fullscreen (f)">Toggle fullscreen</button>
+  <button type="button" data-osc="overview" title="Toggle overview view (o)">Toggle overview view</button>
+  <button type="button" data-osc="present" title="Present fullscreen on a chosen display">Present on display</button>
+  <button type="button" data-osc="presenter" title="Open presenter view (p)">Open presenter view</button>
+</div>
+<div class="overview" aria-hidden="true"><div class="ov-grid" id="ov-grid"></div></div>
+<nav class="route-menu" aria-label="Lompat ke bagian">
+<a href="#2" data-go="2">Board</a><a href="#3" data-go="3">Method</a><a href="#10" data-go="10">Proof</a><a href="#16" data-go="16">Memories</a><a href="#20" data-go="20">Q&amp;A</a>
+</nav>
+<section class="slide center dark active" data-notes="<p><b>Nizar · blok 1 · 3 menit untuk slide 1–2.</b></p><p>Buka dengan tesis: deadline CFP dan jam riset adalah dua benda berbeda. Jangan biarkan tanggal memilih topik.</p><p>Ihsan accepted PyCon JP 2026 sambil mengerjakan skripsi S1; Nizar membawa arc panjang PyCon APAC/HK/ID/TW/HK.</p><p class='cue'>Klik Board di menu atas jika ingin langsung memperlihatkan artefak.</p>">
+  <span class="city">馬尼拉 · 香港 · 台灣 · 広島</span>
+  <p class="overline a">PyJo · 10-Year Anniversary</p>
+  <h1 class="a">Tips &amp; Trik Tembus<br>CFP PyCon Internasional</h1>
+  <p class="muted a">Nizar Akbar Meilani · System Engineer, DomaiNesia</p>
+  <p class="muted a">Muhammad Khoirul Ihsan · Computer Science student, UNNES</p>
+  <p class="small gold-text a">Ihsan · PyCon JP 2026, dibawakan di sela skripsi S1 dan magang di MBZUAI.</p>
+  <div class="title-route a" aria-hidden="true">
+    <svg viewBox="0 0 490 210"><path d="M35 150 C100 45 130 40 175 80 C225 130 255 150 315 125 C370 100 395 25 455 55" fill="none" stroke="#e84a7f" stroke-width="5" class="route"/><path d="M35 178 H455" stroke="#52656e" stroke-width="2"/><g fill="#f2b84b"><circle cx="35" cy="150" r="10"/><circle cx="175" cy="80" r="10"/><circle cx="315" cy="125" r="10"/><circle cx="455" cy="55" r="10"/></g><path d="M35 178 H385" stroke="#218c74" stroke-width="5"/><circle cx="385" cy="178" r="8" fill="#218c74"/></svg>
+    <div class="title-cities"><div><b>馬尼拉</b><span>Manila</span></div><div><b>香港</b><span>Hong Kong</span></div><div><b>台灣</b><span>Taiwan</span></div><div><b>広島</b><span>Hiroshima</span></div></div>
+  </div>
+</section>
+
+<section class="slide" data-notes="<p><b>Nizar · board artefak.</b></p><p>Ini bukan daftar pencapaian. Ini contoh satu board yang menyimpan event, topik, dan status dalam satu tempat.</p><p>Klik setiap baris. Kolom board lengkap: event, CFP close, notify, event date, travel est, topic status, result.</p><p class='cue'>Handover: Ihsan, kenapa risetmu tidak menunggu satu deadline?</p>">
+  <span class="city">香港</span><div class="kicker">Artefak 1 · CFP board</div>
+  <h2>Semua CFP. Satu board.</h2>
+  <div class="board-head"><span>Event</span><span>Topik</span><span>Status</span></div>
+  <div class="board-list">
+    <button class="board-row" data-group="board" data-show="board-apac" aria-pressed="true"><span>APAC 2024 · Nizar</span><span>WordPress Vulnerability Detection</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-apac25" aria-pressed="false"><span>APAC 2025 · Ihsan</span><span>Tracking Planes and Snapping Photos with Python Like a Pro (Sort of)</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-hk25" aria-pressed="false"><span>HK 2025 · Nizar</span><span>IPList to BPFRule</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-id25" aria-pressed="false"><span>ID 2025 · Nizar</span><span>Python meets bpfilter &amp; SafeLine</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-jp26" aria-pressed="false"><span>JP 2026 · Ihsan</span><span>On the movements of the Exoplanet</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-tw26" aria-pressed="false"><span>TW 2026 · Nizar</span><span>BCC vs Python-BPF</span><span class="good">Presented</span></button>
+    <button class="board-row" data-group="board" data-show="board-hk26" aria-pressed="false"><span>HK 2026 · Nizar</span><span>BCC vs Python-BPF</span><span class="good">Presented</span></button>
+  </div>
+  <div class="detail-strip" id="board-apac" data-panel="board" aria-live="polite"><b>PyCon APAC 2024</b><p>“Enhancing Actively Attacked WordPress Vulnerability Detection with Python.”</p></div>
+  <div class="detail-strip" id="board-apac25" data-panel="board" hidden><b>PyCon APAC 2025 · Ihsan</b><p>Tracking planes with Python: aviation APIs/SDR, Raspberry Pi, camera, servo.</p></div>
+  <div class="detail-strip" id="board-hk25" data-panel="board" hidden><b>PyCon Hong Kong 2025</b><p>Panic submit → acceptance. Topik: DDoS mitigation via <span class="mono">XDP_HOOK</span> of bpfilter.</p></div>
+  <div class="detail-strip" id="board-id25" data-panel="board" hidden><b>PyCon Indonesia 2025</b><p>“Python meets bpfilter and safeline: Low Cost HTTP Flood Filtering.”</p></div>
+  <div class="detail-strip" id="board-jp26" data-panel="board" hidden><b>PyCon Japan 2026 · Muhammad Khoirul Ihsan</b><p>“On the movements of the Exoplanet.” Transit photometry dengan Python: NASA Space Apps × BRIN, NASA Exoplanet Archive/MAST, Lightkurve.</p></div>
+  <div class="detail-strip" id="board-tw26" data-panel="board" hidden><b>PyCon Taiwan 2026</b><p>Dataset <span class="mono">sys_enter_execve</span>; architecture + empirical profiling.</p></div>
+  <div class="detail-strip" id="board-hk26" data-panel="board" hidden><b>PyCon Hong Kong 2026</b><p>Submitted 16 May; CFP closed 20 June. Dataset sama, penekanan decision table.</p></div>
+  <p class="caption-note mono">event | CFP close | notify | event date | travel est | topic status | result</p>
+</section>
+
+<section class="slide river" data-state="open" data-notes="<p><b>Ihsan · blok 2 · 4 menit untuk slide 3–7.</b></p><p>Tekan ‘Lewati deadline’. CFP boleh tutup; riset tidak ikut berhenti.</p><p>Deadline berguna untuk memilih kapan submit, bukan untuk memilih apa yang harus buru-buru dikarang.</p>">
+  <span class="city">台灣</span><div class="kicker">Rule 1</div>
+  <h2>Deadline clock ≠ research clock.</h2>
+  <div class="clock-wrap">
+    <div class="clock-line deadline"><b>CFP deadline</b><div class="track" style="--fill:42%"></div><span class="clock-state" data-state-text="open">MASIH BUKA</span><span class="clock-state" data-state-text="closed">TUTUP</span></div>
+    <div class="clock-line research"><b>Research</b><div class="track" style="--fill:88%"></div><span class="clock-state good">LANJUT</span></div>
+  </div>
+  <div class="panel mint" data-state-text="open"><p class="big">Tanggal menentukan kapan submit.<br>Bukan kapan mulai berpikir.</p></div>
+  <div class="panel amber" data-state-text="closed"><p class="big">CFP masuk wishlist.<br>Riset tetap berjalan.</p></div>
+  <div class="button-row"><button class="btn" data-set="closed" data-state-group="clocks" aria-pressed="false">Lewati deadline</button><button class="btn" data-set="open" data-state-group="clocks" aria-pressed="true">Reset clock</button></div>
+</section>
+
+<section class="slide" data-notes="<p><b>Ihsan · dari lomba ke ide.</b></p><p>NASA International Space Apps Challenge 2025, Jakarta. Challenge: memvalidasi exoplanet dengan AI/ML.</p><p>Yang paling terbawa pulang adalah cara bertanya: membaca data astronomi, lalu berkonsultasi dengan Prof. Dr. Thomas Djamaluddin dan Dr. Emanuel Sungging Mumpuni dari BRIN.</p><p>Hasil: Jakarta’s Best Mission Concept &amp; Global Nominee.</p><p class='cue'>Lanjut: dari pengalaman lomba ke topik PyCon JP.</p>">
+  <span class="city">台灣</span><div class="kicker">Ihsan · NASA Space Apps 2025</div>
+  <h2>Yang saya pelajari dari lomba bisa jadi ide.</h2>
+  <div class="grid2" style="align-items:stretch;flex:1;min-height:0;gap:30px">
+    <div style="display:flex;flex-direction:column;justify-content:center">
+      <p class="big">Lomba mengajarkan cara bertanya.</p>
+      <p class="muted" style="margin-top:12px">Challenge NASA Space Apps 2025: memvalidasi exoplanet dengan AI/ML.</p>
+      <ul style="margin-top:12px;font-size:19px;line-height:1.45">
+        <li>Membaca data astronomi</li>
+        <li>Konsultasi dengan peneliti BRIN</li>
+        <li>Menguji temuan di depan juri</li>
+      </ul>
+      <div class="panel mint" style="margin-top:14px">
+        <p style="font-size:20px"><b>Global Nominee</b> · Jakarta's Best Mission Concept</p>
+        <p class="small" style="margin-top:4px;font-size:16px">Narasumber BRIN:<br>Prof. Dr. Thomas Djamaluddin &amp; Dr. Emanuel Sungging Mumpuni</p>
+      </div>
+    </div>
+    <div style="height:100%;min-height:0;overflow:hidden;border-radius:8px;background:#101c24">
+      <img src="images/spaceapps-2025-global-nominee.jpg" width="900" height="1200" loading="lazy" alt="Tim NASA Space Apps 2025 Jakarta memegang sertifikat Jakarta's Best Mission Concept dan Global Nominee" style="width:100%;height:100%;object-fit:cover;object-position:center 40%">
+    </div>
+  </div>
+  <p class="caption-note">NASA International Space Apps Challenge 2025 · Jakarta.</p>
+</section>
+<section class="slide gold" data-notes="<p><b>Ihsan · dari konsultasi ke panggung.</b></p><p>Hackathon selesai, risetnya tidak. AI/ML menyaring kandidat; transit photometry memvalidasi sinyalnya dengan Python: NASA Exoplanet Archive, MAST, Lightkurve.</p><p>Konsultasi dengan Prof. Dr. Thomas Djamaluddin dan Dr. Emanuel Sungging Mumpuni berlanjut jadi topik <i>On the movements of the Exoplanet</i>, dibawakan di PyCon JP 2026, 21 Agustus, 15.30–16.00, Conference Office.</p><p class='cue'>Handover: Nizar, apa yang terjadi kalau deadline datang sebelum riset siap?</p>">
+  <span class="city">台灣</span><div class="kicker">Ihsan · dari konsultasi ke panggung</div>
+  <h2>Hackathon berhenti. Risetnya lanjut.</h2>
+  <p class="muted" style="margin-top:-2px">AI/ML menyaring kandidat. Transit photometry memvalidasi sinyalnya dengan Python.</p>
+  <div style="display:grid;grid-template-columns:1fr 86px 1fr;grid-template-rows:auto auto;align-content:start;align-items:center;flex:1;min-height:0;margin-top:8px;row-gap:9px">
+    <div style="aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#101c24">
+      <img src="images/spaceapps-2025-brin-consultation.png" width="1280" height="717" loading="lazy" alt="Tangkapan layar sesi konsultasi daring tim NASA Space Apps dengan peneliti BRIN" style="width:100%;height:100%;object-fit:cover">
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--accent)">
+      <span style="color:var(--muted);font-size:12px;letter-spacing:.02em">diperdalam</span>
+      <svg viewBox="0 0 64 28" width="64" height="28" aria-hidden="true">
+        <path d="M2 14h50" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <path d="M46 6l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div style="aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#101c24">
+      <img src="images/pycon-jp-2026-stage.jpg" width="1600" height="900" loading="lazy" alt="Muhammad Khoirul Ihsan berbicara di panggung PyCon JP 2026" style="width:100%;height:100%;object-fit:cover">
+    </div>
+    <p class="caption-note" style="margin:0"><b>Konsultasi</b> dengan peneliti BRIN</p>
+    <div></div>
+    <p class="caption-note" style="margin:0"><b style="color:var(--accent)">PyCon JP 2026</b> · 21 Agustus · 15.30–16.00<br><i>On the movements of the Exoplanet</i></p>
+  </div>
+</section>
+
+<section class="slide" style="gap:10px" data-notes="<p><b>Ihsan · data exoplanet.</b></p><p>Ini bukan ilustrasi: ini data Kepler-8b, KIC 6922244, cadence 60 detik, satu kuartal Kepler.</p><p>Tiga panel: flux mentah dengan tiga transit, BLS yang menemukan puncak di 3,52 hari, lalu light curve terlipat yang memperlihatkan bentuk dip.</p><p>Jembatan dari slide sebelumnya: AI/ML menyaring kandidat; transit photometry memvalidasi sinyalnya. Kedalaman dip sekitar 0,8%, periode 3,52 hari.</p><p class='cue'>30 detik; lanjut ke constraint skripsi.</p>">
+  <span class="city">台灣</span><div class="kicker">Ihsan · data, bukan klaim</div>
+  <h2>Sinyalnya kecil. Tapi terukur.</h2>
+  <p class="muted" style="margin-top:-2px;font-size:19px">Kepler-8b · KIC 6922244 · cadence 60 detik · satu kuartal Kepler.</p>
+  <div style="display:grid;grid-template-columns:1fr 40px 1fr;gap:10px;align-items:center">
+    <div class="panel mint" style="padding:7px 14px"><p style="font-size:17px"><b>AI/ML</b> menyaring kandidat</p></div>
+    <div style="text-align:center;color:var(--accent);font-size:24px">→</div>
+    <div class="panel amber" style="padding:7px 14px"><p style="font-size:17px"><b>Transit photometry</b> memvalidasi sinyal</p></div>
+  </div>
+  <div class="grid3" style="gap:16px;margin-top:2px;flex:1;min-height:0;align-content:start">
+    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
+      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-raw.png" width="1364" height="693" loading="lazy" alt="Kurva cahaya mentah Kepler-8b dengan tiga dip transit" style="width:100%;height:auto;display:block"></div>
+      <figcaption class="caption-note" style="font-size:14px"><b>1 · Flux mentah</b><br>tiga transit terlihat</figcaption>
+    </figure>
+    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
+      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-bls.png" width="1364" height="693" loading="lazy" alt="Periodogram BLS Kepler-8b dengan puncak di 3,52 hari" style="width:100%;height:auto;display:block"></div>
+      <figcaption class="caption-note" style="font-size:14px"><b>2 · BLS</b><br>puncak di 3,52 hari</figcaption>
+    </figure>
+    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
+      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-fold.png" width="1364" height="693" loading="lazy" alt="Kurva cahaya Kepler-8b yang dilipat pada periode 3,52 hari" style="width:100%;height:auto;display:block"></div>
+      <figcaption class="caption-note" style="font-size:14px"><b>3 · Terlipat</b><br>bentuk transit</figcaption>
+    </figure>
+  </div>
+  <div class="panel mint" style="padding:9px 16px"><p style="font-size:19px"><b>Periode 3,52 hari</b> · kedalaman ~0,8% · sinyal yang sama, tiga cara melihat.</p></div>
+  <p class="caption-note" style="font-size:14px">Data: Kepler Q02, cadence 60 detik · Lightkurve · NASA Exoplanet Archive/MAST.</p>
+</section>
+
+<section class="slide river" data-notes="<p><b>Ihsan · constraint, bukan alasan.</b></p><p>Skripsi S1 berjalan sepanjang 2025–2026. Riset exoplanet juga berjalan di lane yang sama.</p><p>Hackathon Oktober 2025, riset dan konsultasi BRIN, CFP, lalu PyCon JP 21 Agustus 2026. Tidak ada jeda ajaib di antara titik-titik itu.</p><p>Yang berubah bukan jumlah waktu; yang berubah adalah satu topik yang terus dipakai.</p><p class='cue'>Handover: Nizar, apa yang terjadi kalau deadline datang sebelum riset siap?</p>">
+  <span class="city">台灣</span><div class="kicker">Ihsan · dua lane, satu orang</div>
+  <h2>Skripsi jalan. Riset jalan.</h2>
+  <p class="muted" style="margin-top:-2px">Bukan punya lebih banyak waktu. Punya satu topik yang tidak berhenti.</p>
+  <div style="display:flex;flex-direction:column;gap:18px;margin-top:18px;flex:1;min-height:0">
+    <div style="display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:center">
+      <p style="font-size:18px;font-weight:700">Skripsi S1</p>
+      <div style="position:relative;height:54px;background:#dcece6;border-radius:8px;display:flex;align-items:center;padding:0 18px">
+        <span style="font-size:15px;font-weight:650;color:#155f4f">proposal · analisis · sidang — berjalan sepanjang 2025–2026</span>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:start">
+      <p style="font-size:18px;font-weight:700;padding-top:18px">Riset exoplanet</p>
+      <div style="position:relative;padding-top:18px">
+        <div style="position:absolute;left:6%;right:6%;top:24px;height:3px;background:var(--line)"></div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative">
+          <div style="text-align:center">
+            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
+            <p style="font-size:15px"><b>Okt 2025</b><br>Space Apps Jakarta</p>
+          </div>
+          <div style="text-align:center">
+            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
+            <p style="font-size:15px"><b>2025–2026</b><br>riset + konsultasi BRIN</p>
+          </div>
+          <div style="text-align:center">
+            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
+            <p style="font-size:15px"><b>2026</b><br>CFP PyCon JP</p>
+          </div>
+          <div style="text-align:center">
+            <div style="width:14px;height:14px;border-radius:50%;background:var(--good);margin:0 auto 8px;position:relative;z-index:1"></div>
+            <p style="font-size:15px"><b>21 Agu 2026</b><br>PyCon JP talk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="panel mint" style="padding:11px 16px;margin-top:8px"><p style="font-size:20px"><b>Constraint-nya nyata.</b> Yang berubah: riset tidak menunggu waktu luang yang besar.</p></div>
+  <p class="caption-note">Dua lane berjalan paralel; topik yang sama dipakai di lomba, riset, CFP, dan panggung.</p>
+</section>
+
+<section class="slide" data-state="ready" data-notes="<p><b>Nizar · blok 3 · 3 menit untuk slide 6–7.</b></p><p>Minta ruangan memilih: ready atau belum ready. Klik cabangnya.</p><p>Ready berarti cukup selesai untuk dipertanggungjawabkan, bukan paling canggih.</p>">
+  <span class="city">台灣</span><div class="kicker">Readiness gate</div>
+  <h2>Deadline tiba. Topikmu siap?</h2>
+  <div class="gate">
+    <div class="gate-node ready"><span class="overline">Ready</span><h3>Submit</h3><p class="muted">Ada hasil. Ada sudut pandang.<br>Ada bukti yang bisa diuji.</p></div>
+    <div class="gate-arrow">／　＼</div>
+    <div class="gate-node wait"><span class="overline">Belum ready</span><h3>Wishlist</h3><p class="muted">Tunda CFP-nya.<br>Jangan hentikan risetnya.</p></div>
+  </div>
+  <div class="button-row"><button class="btn" data-set="ready" data-state-group="gate" aria-pressed="true">Topik siap → submit</button><button class="btn" data-set="wishlist" data-state-group="gate" aria-pressed="false">Belum siap → wishlist</button></div>
+</section>
+
+<section class="slide gold" data-state="wishlist" data-notes="<p><b>Nizar · rule 2.</b></p><p>Wishlist bukan kuburan ide dan bukan kegagalan. Itu antrean dengan riset yang masih hidup.</p><p>Klik salah satu tahap untuk memindahkan highlight. Sebut trade-off: lebih sedikit submission per topik; cadence lebih lambat.</p>">
+  <span class="city">台灣</span><div class="kicker">Rule 2</div>
+  <h2>Wishlist is not failure.</h2>
+  <div class="loop" aria-label="Siklus wishlist">
+    <button type="button" class="loop-node" data-step="wishlist" aria-pressed="true"><h3>Wishlist</h3><p class="small muted">CFP lewat</p></button>
+    <button type="button" class="loop-node" data-step="research" aria-pressed="false"><h3>Research</h3><p class="small muted">Bukti bertambah</p></button>
+    <button type="button" class="loop-node" data-step="review" aria-pressed="false"><h3>Review</h3><p class="small muted">Cek tiap kuartal</p></button>
+    <button type="button" class="loop-node" data-step="submit" aria-pressed="false"><h3>Submit</h3><p class="small muted">Saat siap</p></button>
+  </div>
+  <p class="big center-text">Yang didaur ulang bukan deadline-nya.<br><span class="good">Yang tumbuh adalah topiknya.</span></p>
+</section>
+
+<section class="slide" data-notes="<p><b>Ihsan · blok 4 · 4 menit untuk slide 9–11.</b></p><p>Ihsan buka tiga lensa: niche, unique point of view, measured. Klik satu per satu.</p><p>Handover ke Nizar di slide 10: dia mendemokan lensa “measured” dengan benchmark eBPF miliknya. Ihsan kembali di slide 11 untuk tes readiness.</p><p>Reviewer bosan pada topik generik, bukan pada topik yang pernah disubmit di tempat lain.</p>">
+  <span class="city">台灣</span><div class="kicker">Rule 3 · readiness</div>
+  <h2>Bukan paling advanced.<br>Paling jelas bedanya.</h2>
+  <div class="grid3">
+    <button class="choice" data-group="lens" data-show="lens-niche" aria-pressed="true"><h3>Niche</h3><p class="small muted">Masalah spesifik, bukan tema luas.</p></button>
+    <button class="choice" data-group="lens" data-show="lens-pov" aria-pressed="false"><h3>Unique POV</h3><p class="small muted">Pertanyaan dari pengalamanmu.</p></button>
+    <button class="choice" data-group="lens" data-show="lens-measured" aria-pressed="false"><h3>Measured</h3><p class="small muted">Klaim punya artefak.</p></button>
+  </div>
+  <div class="detail-strip lens-detail" id="lens-niche" data-panel="lens" aria-live="polite"><p class="big">“Python eBPF” masih luas.</p><p>“BCC vs Python-BPF pada syscall yang sama” lebih tajam.</p></div>
+  <div class="detail-strip lens-detail" id="lens-pov" data-panel="lens" hidden><p class="big">Jangan hanya membaca dokumentasi.</p><p>Bandingkan dua pipeline dari sisi orang yang harus memilihnya.</p></div>
+  <div class="detail-strip lens-detail" id="lens-measured" data-panel="lens" hidden><p class="big">“Terasa lebih cepat” belum cukup.</p><p>Ukur start cost, CPU per event, syscall, lalu sebut batas instrumennya.</p></div>
+</section>
+
+<section class="slide river" data-notes="<p><b>Nizar · evidence.</b></p><p>Ini artefak Nizar, bukan artefak Ihsan. Ihsan sudah menunjukkan sisi “measured” lewat data exoplanet di slide 6; sekarang Nizar menunjukkan sisi yang sama di benchmark eBPF.</p><p>Ini niche + measured, bukan klaim framework paling canggih.</p><p>2M events, program dan trigger sama. BCC 288.0 G cycles; Python-BPF 219.5 G; Python-BPF 23.8% lebih rendah pada run ini.</p><p><b>Wajib:</b> ini CPU work, bukan latency atau throughput. Host vmnono 3 CPU, perf record -F 199 --call-graph dwarf. Detail ada di appendix.</p>">
+  <span class="city">広島</span><div class="kicker">Evidence · BCC vs Python-BPF</div>
+  <h2>Yang belum ada bukan idenya.<br>Datanya.</h2>
+  <div class="chart" role="img" aria-label="BCC 288.0 miliar cycles; Python-BPF 219.5 miliar cycles. Skala 0 sampai 300 miliar cycles.">
+    <div class="hbar"><b>BCC</b><div class="hbar-track"><div class="hbar-fill" style="--w:96%"></div></div><span class="hbar-value">288.0 G</span></div>
+    <div class="hbar pbpf"><b>Python-BPF</b><div class="hbar-track"><div class="hbar-fill" style="--w:73.17%"></div></div><span class="hbar-value">219.5 G</span></div>
+    <div class="axis"><span>0</span><span>150 G</span><span>300 G cycles</span></div>
+  </div>
+  <div class="grid2" style="align-items:center">
+    <p class="big"><span class="good">23.8% lebih sedikit CPU work</span><br>pada pengukuran ini.</p>
+    <p class="small">2M <span class="mono">sys_enter_execve</span> events · same program · same trigger · <span class="mono">perf record</span><br><span class="warn">Bukan hasil latency. Bukan throughput.</span></p>
+  </div>
+  <a class="inline-link small" href="#25" data-go="25">Lihat metode &amp; batas pengukuran · appendix</a>
+</section>
+<section class="slide" data-notes="<p><b>Ihsan · readiness test.</b></p><p>Ajak audience menguji topik mereka dalam 30 detik. Semua isi sudah terlihat; tombol hanya memindahkan fokus.</p><p>Fabricated topic = shallow talk. Biayanya bukan hanya rejection; topik bisa hangus karena pernah dibawakan dangkal.</p><p class='cue'>Handover: Nizar, satu topik selesai bisa dibawa ke mana saja?</p>">
+  <span class="city">台灣</span><div class="kicker">Tes sebelum submit</div>
+  <h2>Bisa jawab “ya” 3 kali?</h2>
+  <div class="grid3" style="margin:22px 0">
+    <button class="choice readiness-check" aria-pressed="false"><h3>01 · Selesai</h3><p class="small">Eksperimen selesai, bukan rencana.</p></button>
+    <button class="choice readiness-check" aria-pressed="false"><h3>02 · Berbeda</h3><p class="small">POV jelas, bukan ulangan dokumentasi.</p></button>
+    <button class="choice readiness-check" aria-pressed="false"><h3>03 · Terukur</h3><p class="small">Klaim punya angka atau artefak.</p></button>
+  </div>
+  <div class="panel red"><h3 class="warn">Fabricated topic = shallow talk.</h3><p>Cost: rejection + burned topic.</p></div>
+  <p class="muted small">Belum “ya”? Simpan CFP di wishlist. Lanjutkan riset.</p>
+</section>
+
+<section class="slide dark" data-notes="<p><b>Nizar · blok 5 · 4 menit untuk slide 11–13.</b></p><p>Satu topik ready boleh disubmit ke setiap CFP yang terbuka. Jangan copy-paste abstract.</p><p>Klik TW dan HK: dataset tetap, lead dan penekanan audience berubah.</p><p>Disclose hanya jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>">
+  <span class="city">香港 · 台灣</span><div class="kicker">Rule 4</div>
+  <h2>One ready topic, many CFPs.</h2>
+  <div class="route-map">
+    <div class="topic-node">sys_enter_execve<br><span class="small">one ready dataset</span></div>
+    <div class="route-lines">⇢</div>
+    <div class="route-dests">
+      <button class="choice" data-group="route" data-show="route-tw" aria-pressed="true">台灣 · PyCon TW 2026</button>
+      <button class="choice" data-group="route" data-show="route-hk" aria-pressed="false">香港 · PyCon HK 2026</button>
+    </div>
+  </div>
+  <div class="detail-strip" id="route-tw" data-panel="route" aria-live="polite"><h3>Lead: architecture + profiling</h3><p>BCC C-string runtime vs Python-BPF AST. Tunjukkan bagaimana keduanya diukur.</p></div>
+  <div class="detail-strip" id="route-hk" data-panel="route" hidden><h3>Lead: deployment choice</h3><p>Start cost, per-event CPU, syscall count → decision table.</p></div>
+  <p class="small gold-text">Same data. Different lead. Never paste the same abstract.</p>
+</section>
+
+<section class="slide" data-notes="<p><b>Nizar · proof pair.</b></p><p>Ini bukti wishlist recycle menjadi acceptance: dataset sys_enter_execve yang sama masuk TW dan HK.</p><p>Yang berubah bukan angka agar terlihat baru. Yang berubah adalah cara membantu reviewer memahami relevansi untuk audience mereka.</p>">
+  <span class="city">香港 · 台灣</span><div class="kicker">Proof pair · 2 acceptance</div>
+  <h2>Satu dataset. Dua pintu masuk.</h2>
+  <div class="grid2 proof" style="margin-top:54px">
+    <div class="shared">sys_enter_execve</div>
+    <div class="proof-col tw"><p class="overline">PyCon TW 2026</p><h3>Architecture + empirical profiling</h3><p class="muted">BCC C-string runtime<br>vs Python-BPF AST</p><p class="good" style="margin-top:18px">Accepted</p></div>
+    <div class="proof-col"><p class="overline">PyCon HK 2026</p><h3>Measured deployment choice</h3><p class="muted">Start cost · per-event CPU<br>syscall count · current gaps</p><p class="good" style="margin-top:18px">Accepted</p></div>
+  </div>
+  <p class="big center-text">Research tidak dibuat ulang.<br><span class="good">Abstract ditulis ulang.</span></p>
+</section>
+
+<section class="slide river" data-notes="<p><b>Nizar · long arc.</b></p><p>Klik setiap stop. Tekankan panjangnya arc: topik berkembang, bukan sekali jadi.</p><p>APAC 2024 WordPress; HK 2025 IPList to BPFRule; ID 2025 bpfilter + SafeLine; TW dan HK 2026 BCC vs Python-BPF.</p><p class='cue'>Handover ke memory block: sebelum masuk Q&amp;A, 3 menit untuk manusia di balik submission.</p>">
+  <span class="city">香港 · 台灣</span><div class="kicker">The long arc</div>
+  <h2>Bukan satu submission.<br>Satu garis panjang.</h2>
+  <div class="route-stops" style="margin:26px 0">
+    <button class="route-stop" data-group="arc" data-show="arc-apac" aria-pressed="true"><b>2024</b>APAC</button>
+    <button class="route-stop" data-group="arc" data-show="arc-hk25" aria-pressed="false"><b>2025</b>HK</button>
+    <button class="route-stop" data-group="arc" data-show="arc-id25" aria-pressed="false"><b>2025</b>ID</button>
+    <button class="route-stop" data-group="arc" data-show="arc-tw26" aria-pressed="false"><b>2026</b>TW</button>
+    <button class="route-stop" data-group="arc" data-show="arc-hk26" aria-pressed="false"><b>2026</b>HK</button>
+  </div>
+  <div class="detail-strip" id="arc-apac" data-panel="arc" aria-live="polite"><p class="big">WordPress Vulnerability Detection</p><p>Python untuk mendeteksi vulnerability pada WordPress yang sedang diserang.</p></div>
+  <div class="detail-strip" id="arc-hk25" data-panel="arc" hidden><p class="big">IPList → BPFRule</p><p>Python DDoS mitigation via <span class="mono">XDP_HOOK</span> of bpfilter.</p></div>
+  <div class="detail-strip" id="arc-id25" data-panel="arc" hidden><p class="big">Python meets bpfilter &amp; SafeLine</p><p>Low-cost HTTP flood filtering.</p></div>
+  <div class="detail-strip" id="arc-tw26" data-panel="arc" hidden><p class="big">BCC vs Python-BPF</p><p>Dataset <span class="mono">sys_enter_execve</span>; architecture + measured trade-offs.</p></div>
+  <div class="detail-strip" id="arc-hk26" data-panel="arc" hidden><p class="big">Dataset sama, lead berubah</p><p>Decision table untuk memilih toolchain berdasarkan deployment constraint.</p></div>
+  <p class="caption-note">Topic berubah. Benang merahnya: Python + Linux infrastructure + bukti.</p>
+</section>
+<section class="slide memory" data-notes="<p><b>Memory block · both · total 3 menit.</b></p><p>APAC 2024, Yogyakarta. Breakfast dengan Hongkongers. Tidak ada pitch, tidak ada janji. Hanya small talk.</p><p>Jangan bacakan caption. Ceritakan satu momen, lalu lanjut.</p>">
+  <div class="memory-art">
+    <svg viewBox="0 0 1280 590" role="img" aria-label="Ilustrasi meja sarapan dan jalur merah PyCon APAC 2024">
+      <rect width="1280" height="590" fill="#15232e"/><circle cx="1070" cy="100" r="190" fill="#f2b84b" opacity=".9"/><path d="M0 440 C300 320 530 520 800 380 S1120 300 1280 360 V590 H0Z" fill="#218c74" opacity=".45"/>
+      <ellipse cx="640" cy="410" rx="440" ry="105" fill="#f3f6f4"/><ellipse cx="475" cy="385" rx="105" ry="35" fill="#c9d5d3"/><ellipse cx="790" cy="420" rx="105" ry="35" fill="#c9d5d3"/>
+      <path d="M420 280h110v90a55 55 0 0 1-110 0z" fill="#e84a7f"/><path d="M530 300h35a35 35 0 0 1 0 70h-35" fill="none" stroke="#e84a7f" stroke-width="18"/><path d="M735 285h110v90a55 55 0 0 1-110 0z" fill="#4b8bbe"/><path d="M845 305h35a35 35 0 0 1 0 70h-35" fill="none" stroke="#4b8bbe" stroke-width="18"/>
+      <path d="M475 240 C410 150 610 130 540 45 M790 245 C850 160 690 120 765 45" fill="none" stroke="#f3f6f4" stroke-width="6" stroke-linecap="round"/>
+      <text x="62" y="100" fill="#f3f6f4" font-size="54" font-weight="700" font-family="sans-serif">Yogyakarta</text><text x="65" y="142" fill="#b9c8cd" font-size="24" font-family="sans-serif">PyCon APAC · 2024</text>
+    </svg>
+  </div>
+  <div class="memory-caption"><h2>Breakfast. Small talk. Satu meja.</h2><p>PyCon APAC 2024 · pertemuan sebelum submission berikutnya.</p></div>
+</section>
+
+<section class="slide memory acceptance" data-notes="<p><b>HK 2025 · artefak acceptance.</b></p><p>Late-night dare, form dibuka saat timer hampir habis, submit dalam panic. Acceptance ini datang setelahnya.</p><p>Jangan jadikan panic submit sebagai strategi; itu kontras dengan metode yang kita bawakan sekarang.</p>">
+  <div class="memory-art"><img src="images/hk-2025-acceptance.png" width="2304" height="984" loading="lazy" alt="Email PyCon Hong Kong 2025 yang menyatakan proposal diterima"></div>
+  <div class="memory-caption"><h2>Panic submit → accepted.</h2><p>PyCon Hong Kong 2025 · email yang mengubah malam.</p></div>
+</section>
+
+<section class="slide memory" data-notes="<p><b>PyCon ID 2025.</b></p><p>Python meets bpfilter and SafeLine: Low Cost HTTP Flood Filtering.</p><p>Pulang ke komunitas sendiri dengan topik yang masih satu garis dengan riset sebelumnya.</p>">
+  <div class="memory-art">
+    <svg viewBox="0 0 1280 590" role="img" aria-label="Ilustrasi Python, bpfilter, dan SafeLine untuk PyCon Indonesia 2025">
+      <rect width="1280" height="590" fill="#f3f6f4"/><rect x="0" y="0" width="310" height="590" fill="#c84b4b"/><path d="M310 0L610 590H310Z" fill="#f2b84b" opacity=".75"/>
+      <g fill="none" stroke="#15232e" stroke-width="10"><path d="M520 160H1120M520 295H1120M520 430H1120"/><circle cx="610" cy="160" r="28" fill="#e84a7f"/><circle cx="810" cy="295" r="28" fill="#218c74"/><circle cx="1010" cy="430" r="28" fill="#4b8bbe"/></g>
+      <g font-family="monospace" font-size="30" fill="#15232e"><text x="670" y="170">Python</text><text x="870" y="305">bpfilter</text><text x="740" y="440">SafeLine</text></g><text x="70" y="110" fill="#fff" font-size="52" font-weight="700" font-family="sans-serif">PyCon</text><text x="70" y="172" fill="#fff" font-size="52" font-weight="700" font-family="sans-serif">ID 2025</text>
+    </svg>
+  </div>
+  <div class="memory-caption"><h2>Python meets bpfilter &amp; SafeLine.</h2><p>Low Cost HTTP Flood Filtering · PyCon Indonesia 2025.</p></div>
+</section>
+
+<section class="slide memory" data-notes="<p><b>Memory wall · PyCon TW 2026 + PyCon HK 2026 · 14 foto.</b></p><p>Satu dinding untuk seluruh arsip. Klik satu foto untuk tampil penuh; X atau Backspace untuk kembali.</p><p>Sebut konteks besarnya saja, lalu biarkan foto yang bicara. Jangan baca 14 foto satu per satu.</p>">
+  <div class="memory-art wall-art">
+    <div class="wall-grid" aria-label="Dinding 14 foto kenangan PyCon TW 2026 dan PyCon HK 2026">
+      <button class="wall-item" data-wall="images/memory-tw-hk-01.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 01" aria-label="Perbesar foto kenangan 01" aria-pressed="false"><img src="images/memory-tw-hk-01.jpg" width="1600" height="900" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-03.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 02" aria-label="Perbesar foto kenangan 02" aria-pressed="false"><img src="images/memory-tw-hk-03.jpg" width="1600" height="1067" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-05.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 03" aria-label="Perbesar foto kenangan 03" aria-pressed="false"><img src="images/memory-tw-hk-05.jpg" width="1600" height="1067" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-07.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 04" aria-label="Perbesar foto kenangan 04" aria-pressed="false"><img src="images/memory-tw-hk-07.jpg" width="1600" height="1067" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-09.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 05" aria-label="Perbesar foto kenangan 05" aria-pressed="false"><img src="images/memory-tw-hk-09.jpg" width="1600" height="1066" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-10.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 06" aria-label="Perbesar foto kenangan 06" aria-pressed="false"><img src="images/memory-tw-hk-10.jpg" width="1600" height="1067" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-12.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 07" aria-label="Perbesar foto kenangan 07" aria-pressed="false"><img src="images/memory-tw-hk-12.jpg" width="964" height="1280" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-13.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 08" aria-label="Perbesar foto kenangan 08" aria-pressed="false"><img src="images/memory-tw-hk-13.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-14.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 09" aria-label="Perbesar foto kenangan 09" aria-pressed="false"><img src="images/memory-tw-hk-14.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-15.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 10" aria-label="Perbesar foto kenangan 10" aria-pressed="false"><img src="images/memory-tw-hk-15.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-16.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 11" aria-label="Perbesar foto kenangan 11" aria-pressed="false"><img src="images/memory-tw-hk-16.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-17.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 12" aria-label="Perbesar foto kenangan 12" aria-pressed="false"><img src="images/memory-tw-hk-17.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-18.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 13" aria-label="Perbesar foto kenangan 13" aria-pressed="false"><img src="images/memory-tw-hk-18.jpg" width="1600" height="1200" alt="" loading="lazy"></button>
+      <button class="wall-item" data-wall="images/memory-tw-hk-19.jpg" data-alt="Foto kenangan PyCon TW/HK 2026 14" aria-label="Perbesar foto kenangan 14" aria-pressed="false"><img src="images/memory-tw-hk-19.jpg" width="1200" height="1600" alt="" loading="lazy"></button>
+    </div>
+    <div class="wall-focus" id="wall-focus" tabindex="-1" hidden>
+      <img id="wall-image" src="images/memory-tw-hk-01.jpg" width="1600" height="900" alt="Foto kenangan PyCon TW/HK 2026 01">
+      <p id="wall-caption">Foto kenangan PyCon TW/HK 2026 01 · 14 foto total.</p>
+      <p class="wall-key">X / Backspace · tutup foto</p>
+    </div>
+  </div>
+  <div class="memory-caption"><h2>14 kenangan. Satu dinding.</h2><p>PyCon TW 2026 + PyCon HK 2026 · klik foto untuk tampil penuh.</p></div>
+</section>
+
+<section class="slide memory" data-notes="<p><b>Ihsan · PyCon JP 2026.</b></p><p><i>On the movements of the Exoplanet</i> · 21 Agustus, 15.30–16.00, 30 menit, Conference Office.</p><p>Dibawakan sambil mengerjakan skripsi S1 dan magang di MBZUAI. Skripsi jadi constraint nyata, bukan alasan untuk menunda riset atau submission.</p><p class='cue'>20 detik saja; lanjut ke Hong Kong.</p>">
+  <div class="memory-art"><img src="images/pycon-jp-2026-stage.jpg" width="1600" height="900" loading="lazy" alt="Muhammad Khoirul Ihsan berbicara di panggung PyCon JP 2026"></div>
+  <div class="memory-caption"><h2>On the movements of the Exoplanet</h2><p>PyCon JP 2026 · Muhammad Khoirul Ihsan · 21 Agustus, 15.30–16.00 · dibawakan di sela skripsi S1.</p></div>
+</section>
+
+<section class="slide memory session" data-notes="<p><b>PyCon HK 2026 · accepted session.</b></p><p>Satu dataset kembali masuk, kali ini dengan decision table yang lebih tajam.</p><p class='cue'>Setelah slide ini, moderator ambil alih untuk warm-up dan hot seat.</p>">
+  <div class="memory-art"><img src="images/hk-2026-session.png" width="966" height="648" loading="lazy" alt="Kartu jadwal sesi Nizar Akbar Meilani di PyCon Hong Kong 2026, Python eBPF BCC versus Python-BPF, pukul 13.50"></div>
+  <div class="memory-caption"><h2>One topic. Another Hong Kong.</h2><p>PyCon Hong Kong 2026 · 30 minutes · accepted.</p></div>
+</section>
+<section class="slide gold" data-notes="<p><b>Moderated Q&amp;A · 8 menit.</b></p><p>Warm-up: ‘How many of you submitted a CFP this year?’ Angkat tangan, lalu work the room.</p><p>Hot seat: pertanyaan sama ke dua pembicara, back to back. Jika floor diam, klik prompt.</p><p>Primary answerer: 1 Nizar; 2 Ihsan; 3 Nizar; 4 Ihsan; 5 Nizar; 6 Ihsan; 7 dan 8 both.</p><p>Semua pertanyaan tercetak di appendix slide 25.</p>">
+  <span class="city">広島</span><div class="kicker">Moderated Q&amp;A · hot seat</div>
+  <h2>Siapa yang submit CFP tahun ini?</h2>
+  <p class="small muted">Jika floor diam, pilih satu prompt. Satu pertanyaan → dua jawaban → contrast.</p>
+  <div class="button-grid">
+    <button class="choice" data-group="qa" data-show="qa-1" aria-pressed="true">Wishlist</button><button class="choice" data-group="qa" data-show="qa-2" aria-pressed="false">Unfinished</button><button class="choice" data-group="qa" data-show="qa-3" aria-pressed="false">Rejection</button><button class="choice" data-group="qa" data-show="qa-4" aria-pressed="false">Procrastination</button>
+    <button class="choice" data-group="qa" data-show="qa-5" aria-pressed="false">3 reviewers</button><button class="choice" data-group="qa" data-show="qa-6" aria-pressed="false">Niche test</button><button class="choice" data-group="qa" data-show="qa-7" aria-pressed="false">Duo friction</button><button class="choice" data-group="qa" data-show="qa-8" aria-pressed="false">PyJo next</button>
+  </div>
+  <div class="panel question-box" id="qa-1" data-panel="qa" aria-live="polite"><h3>“What is on your wishlist right now, and how long has it been sitting there?”</h3></div>
+  <div class="panel question-box" id="qa-2" data-panel="qa" hidden><h3>“Describe a CFP you submitted with a topic you had not finished.”</h3></div>
+  <div class="panel question-box" id="qa-3" data-panel="qa" hidden><h3>“Which of your rejections was actually correct?”</h3></div>
+  <div class="panel question-box" id="qa-4" data-panel="qa" hidden><h3>“Isn’t ‘wait until the research is ready’ just procrastination with extra steps?”</h3></div>
+  <div class="panel question-box" id="qa-5" data-panel="qa" hidden><h3>“Three reviewers read your abstract at three conferences: what must differ in each?”</h3></div>
+  <div class="panel question-box" id="qa-6" data-panel="qa" hidden><h3>“You said niche and unique. Give the test: how do I check my topic before submitting?”</h3></div>
+  <div class="panel question-box" id="qa-7" data-panel="qa" hidden><h3>“Nizar — what should Ihsan not copy from you? Ihsan — what does Nizar still get wrong?”</h3></div>
+  <div class="panel question-box" id="qa-8" data-panel="qa" hidden><h3>“PyJo is ten years old. What should this community change so more of you submit?”</h3></div>
+  <a class="inline-link small" href="#27" data-go="27">Buka semua planted questions · appendix</a>
+</section>
+
+<section class="slide editorial dark" data-notes="<p><b>Open floor · both · 3 menit.</b></p><p>Ajak audience menyebut topik atau wishlist mereka. Dengarkan, lalu bantu pilih langkah readiness berikutnya.</p><p>Tutup dengan tiga kata kerja: selesaikan riset, pilih CFP, submit saat siap.</p>">
+  <span class="city">広島</span><div class="kicker">Open floor</div>
+  <h2>Apa yang ada di<br><span class="gold-text">CFP wishlist-mu?</span></h2>
+  <p class="takeaway">Selesaikan risetnya.<br>Pilih CFP-nya.<br><span class="good">Submit saat siap.</span></p>
+  <p class="muted">Satu topik unik yang selesai bisa menempuh banyak rute.</p>
+</section>
+
+<section class="slide" data-notes="<p><b>Appendix · CFP board.</b></p><p>Gunakan saat audience bertanya cara memulai board. Satu baris per event; update topic status tanpa menghapus wishlist.</p><p>Contoh tanggal yang tersedia: HK 2026 submitted 16 May, CFP close 20 June 2026 23.59 HKT.</p>">
+  <span class="city">Appendix · 01</span><p class="appendix-tag">Jump-to dari Board / Q&amp;A</p>
+  <h2>Board yang bisa dipelihara.</h2>
+  <div class="schema">event | CFP close | notify | event date | travel est<br>topic status: research / ready / submitted / wishlist | result</div>
+  <div class="grid3" style="margin-top:12px">
+    <div class="panel"><h3>Research</h3><p class="small muted">Belum ada hasil yang cukup.</p></div>
+    <div class="panel mint"><h3>Ready</h3><p class="small muted">Boleh pilih CFP yang terbuka.</p></div>
+    <div class="panel amber"><h3>Wishlist</h3><p class="small muted">CFP lewat; riset tetap hidup.</p></div>
+  </div>
+  <div class="detail-strip"><b>Contoh terverifikasi · HK 2026</b><p>Submitted 16 May 2026 · CFP close 20 June 2026, 23.59 HKT · session accepted.</p></div>
+  <p class="caption-note">Review wishlist tiap kuartal. Jika orang lain publish lebih dulu, tajamkan POV atau ganti rute.</p>
+  <a class="inline-link small" href="#2" data-go="2">← Kembali ke board</a>
+</section>
+
+<section class="slide river" data-notes="<p><b>Appendix · benchmark scope.</b></p><p>Jangan biarkan angka 23.8% lolos tanpa konteks.</p><p>perf record mengukur on-CPU work, tidak menghitung blocked time. Run fork-bound; wall time ditentukan trigger. Profiler juga menambah overhead.</p><p>Klaim yang aman: pada run ini Python-BPF menggunakan 23.8% lebih sedikit PMU cycles daripada BCC.</p>">
+  <span class="city">Appendix · 02</span><p class="appendix-tag">Jump-to dari Evidence</p>
+  <h2>Angka yang sama.<br>Batas yang jelas.</h2>
+  <div class="grid2">
+    <div class="panel mint"><h3>Setup</h3><p class="small">Host <span class="mono">vmnono</span> · 3 CPUs<br>2M <span class="mono">sys_enter_execve</span><br>Same program · same trigger<br><span class="mono">perf record -F 199 --call-graph dwarf</span></p></div>
+    <div class="panel"><h3>Result</h3><p class="small">BCC: <span class="mono">288.0 G cycles</span><br>Python-BPF: <span class="mono">219.5 G cycles</span><br>Delta: <span class="mono good">−23.8%</span><br>Run tag: <span class="mono">20261010T120000Z</span></p></div>
+  </div>
+  <div class="panel red"><h3 class="warn">Jangan simpulkan latency / throughput.</h3><p class="small">Cycles hanya terakumulasi saat on-CPU. Blocked time tidak terlihat. Trigger sequential <span class="mono">fork → exec → wait</span> membuat wall time fork-bound.</p></div>
+  <p class="caption-note">Sumber: BCC vs Python-BPF sys_enter_execve with_map under perf record, flamegraphs, vmnono.</p>
+  <a class="inline-link small" href="#10" data-go="10">← Kembali ke evidence</a>
+</section>
+
+<section class="slide gold" data-notes="<p><b>Appendix · abstract craft.</b></p><p>Resubmission bukan masalah. Abstract generik adalah masalah.</p><p>Untuk tiga reviewer, pertahankan dataset dan angka. Ubah lead, audience relevance, dan keputusan yang bisa diambil attendee.</p><p>Disclosure hanya jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>">
+  <span class="city">Appendix · 03</span><p class="appendix-tag">Jump-to dari Rule 4 / Q&amp;A</p>
+  <h2>Tiga reviewer. Tiga alasan peduli.</h2>
+  <div class="grid3" style="margin:20px 0">
+    <div class="panel"><p class="overline">Tetap</p><h3>Evidence</h3><p class="small">Dataset, metode, angka, batas klaim.</p></div>
+    <div class="panel mint"><p class="overline">Berubah</p><h3>Lead</h3><p class="small">Masalah yang dibuka di paragraf pertama.</p></div>
+    <div class="panel amber"><p class="overline">Berubah</p><h3>Relevance</h3><p class="small">Apa yang bisa dipakai audience event itu.</p></div>
+  </div>
+  <div class="detail-strip"><h3>Tes abstract</h3><p>Setelah membaca paragraf pertama, reviewer bisa menjawab: <b>“Kenapa talk ini cocok untuk audience kami?”</b></p></div>
+  <p class="big">Re-submit topiknya.<br><span class="warn">Jangan copy-paste abstract-nya.</span></p>
+  <p class="caption-note">Disclose jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>
+  <a class="inline-link small" href="#12" data-go="12">← Kembali ke Rule 4</a>
+</section>
+
+<section class="slide" data-notes="<p><b>Appendix · semua planted questions.</b></p><p>Jangan tanya jumlah submission, ‘where do I start’, atau ‘is resubmitting okay’; deck sudah menjawabnya.</p><p>Hot seat: satu pertanyaan untuk dua pembicara, jawaban back to back. Jangan dua suara bersamaan.</p>">
+  <span class="city">Appendix · 04</span><p class="appendix-tag">Moderator card</p>
+  <h2>8 pertanyaan. Tanpa résumé answer.</h2>
+  <ol class="questions">
+    <li>“What is on your wishlist right now, and how long has it been sitting there?”</li>
+    <li>“Describe a CFP you submitted with a topic you had not finished.”</li>
+    <li>“Which of your rejections was actually correct?”</li>
+    <li>“Isn’t ‘wait until the research is ready’ just procrastination with extra steps?”</li>
+    <li>“Three reviewers read your abstract at three conferences: what must differ in each?”</li>
+    <li>“You said niche and unique. Give the test: how do I check my topic before submitting?”</li>
+    <li>“Nizar — what should Ihsan <i>not</i> copy from you? Ihsan — what does Nizar still get wrong?”</li>
+    <li>“PyJo is ten years old. What should this community change so more of you submit?”</li>
+  </ol>
+  <div class="panel amber"><p><b>Fallback:</b> 2 seeded questions dari pembicara → planted list → open floor.</p></div>
+  <a class="inline-link small" href="#22" data-go="22">← Kembali ke hot seat</a>
+</section>
+
+<section class="slide dark" style="gap:10px" data-notes="<p><b>Appendix · Lightkurve walkthrough.</b></p><p>Buka hanya jika audience Q&amp;A bertanya ‘bagaimana sebenarnya caranya?’.</p><p>Lima baris: flatten untuk membuang tren lambat, to_periodogram dengan BLS untuk mencari periode, fold pada periode terbaik, bin untuk mengurangi noise, lalu baca kedalaman transit.</p><p>Angka di slide ini berasal dari notebook Kepler-8b yang sama dengan slide 6.</p>">
+  <span class="city">Appendix · 05</span><p class="appendix-tag">Jump-to dari data exoplanet</p>
+  <h2>Lima baris. Satu planet.</h2>
+  <div class="schema" style="font-size:16px;line-height:1.5;margin-top:4px;padding:16px 20px">lc = lk.search_lightcurve("KIC 6922244", mission="Kepler").download()<br>
+lc = lc.remove_nans().normalize()<br>
+flat = lc.flatten(window_length=401, polyorder=2)<br>
+bls = flat.to_periodogram(method="bls")  <span style="color:#93a4bb"># puncak → 3,52 hari</span><br>
+folded = flat.fold(period=bls.period_at_max_power)<br>
+binned = folded.bin(n_bins=160); binned.plot()</div>
+  <div style="display:flex;align-items:center;gap:10px;margin-top:12px;font-size:17px;flex-wrap:wrap">
+    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>flatten</b> · buang tren lambat</span>
+    <span style="color:var(--accent)">→</span>
+    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>BLS</b> · cari periode</span>
+    <span style="color:var(--accent)">→</span>
+    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>fold</b> · lipat ke satu fase</span>
+    <span style="color:var(--accent)">→</span>
+    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>bin</b> · redam noise</span>
+  </div>
+  <div class="grid3" style="margin-top:14px;gap:14px">
+    <div class="panel"><h3>flatten()</h3><p class="small muted">Buang tren instrumen dan variabilitas bintang yang lambat.</p></div>
+    <div class="panel mint"><h3>BLS</h3><p class="small muted">Uji banyak periode; puncak tertinggi = transit paling konsisten.</p></div>
+    <div class="panel amber"><h3>fold() · bin()</h3><p class="small muted">Lipat semua siklus ke satu fase, lalu rata-ratakan untuk meredam noise.</p></div>
+  </div>
+  <div class="detail-strip"><b>Hasil Kepler-8b</b><p>Periode 3,52 hari · kedalaman ~0,8% · bentuk dip yang sama dengan slide 6.</p></div>
+  <p class="caption-note">Notebook dan slide asli ada di materi talk <i>On the movements of the Exoplanet</i>.</p>
+  <a class="inline-link small" href="#6" data-go="6">← Kembali ke data exoplanet</a>
+</section>
+
+<section class="slide dark" style="gap:12px" data-notes="<p><b>Appendix · konsep transit photometry.</b></p><p>Dipakai kalau audience bertanya dari nol: sebenarnya apa yang kita ukur?</p><p>Bintang bercahaya stabil. Saat planet melintas di depan bintang, sebagian cahaya tertutup dan flux turun membentuk dip.</p><p>Jarak antar-dip memberi periode orbit; kedalaman dip memberi perkiraan ukuran planet; durasi memberi informasi lintasan.</p>">
+  <span class="city">Appendix · 06</span><p class="appendix-tag">Konsep · transit photometry</p>
+  <h2>Kenapa cahaya meredup?</h2>
+  <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;border:1px solid #40515a;border-radius:8px;overflow:hidden;background:#0b1822">
+    <svg viewBox="0 0 1280 590" width="1280" height="590" role="img" aria-label="Ilustrasi kurva cahaya transit exoplanet dan planet melintas di depan bintang" style="width:100%;height:100%">
+      <rect width="1280" height="590" fill="#0b1822"/><g fill="#d9e6ea"><circle cx="120" cy="90" r="2"/><circle cx="230" cy="180" r="3"/><circle cx="360" cy="70" r="2"/><circle cx="500" cy="145" r="2"/><circle cx="720" cy="80" r="3"/><circle cx="890" cy="140" r="2"/><circle cx="1100" cy="65" r="3"/><circle cx="1180" cy="210" r="2"/><circle cx="990" cy="240" r="2"/><circle cx="160" cy="280" r="2"/></g>
+      <circle cx="300" cy="230" r="118" fill="#f2b84b"/><circle cx="300" cy="230" r="154" fill="none" stroke="#f2b84b" stroke-width="2" opacity=".35"/><circle cx="390" cy="185" r="27" fill="#15232e"/>
+      <path d="M560 330 H660 C720 330 735 350 760 385 C785 420 805 440 850 440 C895 440 915 420 940 385 C965 350 980 330 1040 330 H1160" fill="none" stroke="#e84a7f" stroke-width="8" stroke-linecap="round"/>
+      <path d="M560 330 H660 C720 330 735 350 760 385 C785 420 805 440 850 440 C895 440 915 420 940 385 C965 350 980 330 1040 330 H1160" fill="none" stroke="#f3f6f4" stroke-width="2" stroke-dasharray="6 10" opacity=".5"/>
+      <text x="560" y="285" fill="#b9c8cd" font-size="20" font-family="sans-serif">ilustrasi transit photometry</text><text x="560" y="500" fill="#f3f6f4" font-size="28" font-family="monospace">brightness ↓ saat planet lewat</text>
+    </svg>
+  </div>
+  <div class="detail-strip" style="background:#20323d;border-color:#40515a"><b>Planet lewat di depan bintang.</b> Sebagian cahaya tertutup, flux turun. Jarak antar-dip memberi periode; kedalaman dip memberi perkiraan ukuran planet.</div>
+  <a class="inline-link small" href="#6" data-go="6">← Kembali ke data exoplanet</a>
+</section>
+<div class="counter"></div>
+<div id="notes-panel" role="status" aria-live="polite"><b id="notes-num"></b><div id="notes-text"></div></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const counter=document.querySelector('.counter');
+const progress=document.querySelector('.progress');
+const panel=document.getElementById('notes-panel');
+const notesNum=document.getElementById('notes-num');
+const notesText=document.getElementById('notes-text');
+const routeLinks=[...document.querySelectorAll('.route-menu a')];
+const osc=document.querySelector('.osc');
+const params=new URLSearchParams(location.search);
+const IN_PRESENTER=params.get('view')==='presenter';
+const SYNC_KEY=params.get('sync')||Math.random().toString(36).slice(2);
+const SYNC_STORE='pyjo-deck-'+SYNC_KEY;
+let i=0,notesOpen=false,presenterMode=IN_PRESENTER,overviewOn=false,presentWin=null,pvTimer=null,noteScale=1,timerStart=Date.now(),presenterIndex=0;
+let notifyPresent=()=>{};
+
+function updateChrome(){
+  counter.textContent=`${i+1} / ${slides.length}`;
+  progress.style.width=(slides.length>1?i/(slides.length-1)*100:100)+'%';
+  const section=({14:1,3:2,4:2,5:2,6:2,8:3,9:3,10:3,11:3,15:4,16:4,17:4,18:4,19:4,21:5,23:6,25:6})[i]??0;
+  routeLinks.forEach(a=>a.setAttribute('aria-current',String(Number(a.dataset.go)===section)));
+  if(osc)oscState();
+}
+window.updateChrome=updateChrome;
+function go(n){
+  n=Number(n);
+  if(!Number.isInteger(n)||n<0||n>=slides.length)return;
+  if(n!==i){slides[i].classList.remove('active');i=n;slides[i].classList.add('active')}
+  history.replaceState(null,'','#'+(i+1));
+  updateChrome();
+  if(notesOpen)showNotes();
+  notifyPresent();
+  if(overviewOn)layoutOverview();
+}
+function showNotes(){
+  const el=slides[i].querySelector('.notes');
+  notesNum.textContent=`Slide ${i+1} / ${slides.length}`;
+  notesText.innerHTML=slides[i].dataset.notes||(el&&el.innerHTML.trim())||'(no notes)';
+}
+
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();go(Number(a.dataset.go)-1);
+}));
+document.querySelectorAll('[data-show]').forEach(btn=>btn.addEventListener('click',()=>{
+  const root=btn.closest('.slide'),group=btn.dataset.group;
+  root.querySelectorAll(`[data-group="${group}"]`).forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  root.querySelectorAll(`[data-panel="${group}"]`).forEach(p=>{p.hidden=p.id!==btn.dataset.show});
+}));
+document.querySelectorAll('[data-set]').forEach(btn=>btn.addEventListener('click',()=>{
+  const root=btn.closest('.slide'),group=btn.dataset.stateGroup;
+  root.dataset.state=btn.dataset.set;
+  root.querySelectorAll(`[data-state-group="${group}"]`).forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+}));
+document.querySelectorAll('.readiness-check').forEach(btn=>btn.addEventListener('click',()=>{
+  btn.setAttribute('aria-pressed',String(btn.getAttribute('aria-pressed')!=='true'));
+}));
+document.querySelectorAll('.loop-node').forEach(btn=>btn.addEventListener('click',()=>{
+  const slide=btn.closest('.slide');
+  slide.dataset.state=btn.dataset.step;
+  slide.querySelectorAll('.loop-node').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+}));
+const wallFocus=document.getElementById('wall-focus'),wallImage=document.getElementById('wall-image'),wallCaption=document.getElementById('wall-caption');
+document.querySelectorAll('.wall-item').forEach(btn=>btn.addEventListener('click',()=>{
+  const thumb=btn.querySelector('img');
+  document.querySelectorAll('.wall-item').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  wallImage.src=btn.dataset.wall;wallImage.alt=btn.dataset.alt;
+  wallImage.setAttribute('width',thumb.getAttribute('width'));wallImage.setAttribute('height',thumb.getAttribute('height'));
+  wallCaption.textContent=btn.dataset.alt+' · 14 foto total.';
+  wallFocus.hidden=false;wallFocus.focus();
+}));
+function closeWallPhoto(){
+  if(!wallFocus||wallFocus.hidden)return false;
+  const selected=document.querySelector('.wall-item[aria-pressed="true"]');
+  wallFocus.hidden=true;
+  document.querySelectorAll('.wall-item').forEach(b=>b.setAttribute('aria-pressed','false'));
+  selected?.focus();
+  return true;
+}
+addEventListener('keydown',e=>{
+  if((e.key==='Escape'||e.key==='x'||e.key==='X'||e.key==='Backspace')&&closeWallPhoto()){e.preventDefault();e.stopPropagation()}
+},true);
+
+function toggleFullscreen(){
+  if(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});
+  else document.exitFullscreen();
+}
+function syncFullscreenBtn(){
+  osc?.querySelector('[data-osc="fullscreen"]')?.classList.toggle('exit',!!document.fullscreenElement);
+}
+['fullscreenchange','webkitfullscreenchange'].forEach(ev=>document.addEventListener(ev,()=>{syncFullscreenBtn();setTimeout(()=>{if(!document.fullscreenElement)closeWallPhoto()},0)}));
+let oscIdle=null;
+function oscShow(){
+  if(!osc)return;
+  osc.setAttribute('aria-hidden','false');
+  clearTimeout(oscIdle);
+  oscIdle=setTimeout(()=>{if(!osc.matches(':hover')&&!osc.contains(document.activeElement))osc.setAttribute('aria-hidden','true')},2600);
+}
+function oscState(){
+  if(!osc)return;
+  osc.querySelector('[data-osc="page"]').textContent=`Page ${i+1} of ${slides.length}`;
+  osc.querySelector('[data-osc="prev"]').disabled=i===0;
+  osc.querySelector('[data-osc="next"]').disabled=i===slides.length-1;
+}
+function buildOverview(){
+  const grid=document.getElementById('ov-grid');
+  if(grid.dataset.built)return;
+  slides.forEach((s,k)=>{
+    const cell=document.createElement('div');cell.className='ov-cell';cell.dataset.go=k;
+    const frame=document.createElement('div');frame.className='ov-frame';
+    const clone=s.cloneNode(true);clone.classList.add('active');clone.removeAttribute('data-notes');
+    clone.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
+    clone.querySelectorAll('button,a').forEach(e=>{e.tabIndex=-1});
+    frame.appendChild(clone);
+    const num=document.createElement('span');num.className='ov-num';num.textContent=k+1;
+    cell.append(frame,num);
+    cell.addEventListener('click',()=>{go(k);toggleOverview(false)});
+    grid.appendChild(cell);
+  });
+  grid.dataset.built='1';
+}
+function layoutOverview(){
+  document.querySelectorAll('.ov-cell').forEach((cell,k)=>{
+    cell.querySelector('.ov-frame').style.transform=`scale(${cell.clientWidth/1280})`;
+    cell.classList.toggle('on',k===i);
+  });
+}
+function toggleOverview(force){
+  const ov=document.querySelector('.overview');
+  if(!ov||IN_PRESENTER)return;
+  overviewOn=force===undefined?!overviewOn:force;
+  ov.setAttribute('aria-hidden',overviewOn?'false':'true');
+  if(overviewOn){buildOverview();layoutOverview()}
+}
+function publish(){
+  const state=JSON.stringify({index:i});
+  try{localStorage.setItem(SYNC_STORE,state)}catch(e){}
+  if(presentWin&&!presentWin.closed)presentWin.postMessage({type:'state',state},'*');
+}
+notifyPresent=publish;
+function readState(raw){
+  let s;try{s=JSON.parse(raw)}catch(e){return}
+  if(!s||typeof s.index!=='number')return;
+  if(IN_PRESENTER){presenterIndex=Math.max(0,Math.min(slides.length-1,s.index));paintPresenter()}
+  else go(s.index);
+}
+addEventListener('storage',e=>{if(e.key===SYNC_STORE&&e.newValue)readState(e.newValue)});
+addEventListener('message',e=>{
+  const d=e.data||{};
+  if(d.type==='state')readState(d.state);
+  else if(d.type==='nav'&&!IN_PRESENTER){
+    if(d.action==='next')go(i+1);
+    else if(d.action==='prev')go(i-1);
+  }
+});
+
+function pickScreen(screens){
+  return new Promise(resolve=>{
+    const ov=document.createElement('div');ov.className='screenpick';
+    const inner=document.createElement('div');inner.className='sp-inner';
+    const q=document.createElement('p');q.textContent='Present fullscreen on which display?';inner.appendChild(q);
+    screens.forEach((s,k)=>{
+      const b=document.createElement('button');
+      const bits=['Display '+(k+1),s.width+'×'+s.height];
+      if(s.isPrimary)bits.push('primary');
+      if(s.label)bits.push(s.label);
+      b.textContent=bits.join(' · ');
+      b.addEventListener('click',()=>{ov.remove();resolve(s)});
+      inner.appendChild(b);
+    });
+    const cancel=document.createElement('button');cancel.dataset.cancel='';cancel.textContent='Cancel';
+    cancel.addEventListener('click',()=>{ov.remove();resolve(null)});inner.appendChild(cancel);
+    ov.addEventListener('click',e=>{if(e.target===ov){ov.remove();resolve(null)}});
+    const esc=e=>{if(e.key!=='Escape')return;e.preventDefault();e.stopPropagation();removeEventListener('keydown',esc,true);ov.remove();resolve(null)};
+    addEventListener('keydown',esc,true);
+    ov.appendChild(inner);document.body.appendChild(ov);
+  });
+}
+function presentHint(text){
+  document.querySelector('.sp-hint')?.remove();
+  const el=document.createElement('div');el.className='sp-hint';el.setAttribute('role','status');el.textContent=text;
+  document.body.appendChild(el);setTimeout(()=>el.remove(),7000);
+}
+async function presentOnScreen(){
+  const root=document.documentElement;
+  const plain=()=>root.requestFullscreen().catch(()=>{});
+  if(!('getScreenDetails' in window)){
+    presentHint('This browser has no window-management API — presenting on the current display only.');
+    return plain();
+  }
+  let details;
+  try{
+    details=await Promise.race([window.getScreenDetails(),new Promise((_,reject)=>setTimeout(()=>reject(new Error('window-management timeout')),2000))]);
+  }catch(e){
+    presentHint(location.protocol==='file:'?'Second-screen presenting needs an http:// origin. Run `python3 -m http.server` in the deck folder and open http://localhost:8000/slides.html — then allow window management once.':'Window management permission was not granted — allow it for this site, then click again.');
+    return plain();
+  }
+  const target=details.screens.length>1?await pickScreen(details.screens):details.screens[0];
+  if(!target)return;
+  if(document.fullscreenElement===root)await document.exitFullscreen().catch(()=>{});
+  try{await root.requestFullscreen({screen:target})}catch(e){return plain()}
+  if(target!==details.currentScreen){
+    setTimeout(()=>{
+      if(document.fullscreenElement&&target!==details.currentScreen){
+        presentHint('Chrome stayed on '+details.currentScreen.label+' — drag this window to '+target.label+' and it presents there. (Cross-display fullscreen is unsupported on this Chrome build.)');
+      }
+    },900);
+  }
+}
+
+function notesOf(slide){
+  const el=slide.querySelector('.notes');
+  return slide.dataset.notes||(el&&el.innerHTML.trim())||'<p style="color:#5b6b80">(no notes for this slide)</p>';
+}
+function cloneForPresenter(slide){
+  const clone=slide.cloneNode(true);
+  clone.classList.add('active');clone.removeAttribute('data-notes');
+  clone.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
+  clone.querySelectorAll('button,a').forEach(e=>{e.tabIndex=-1});
+  return clone;
+}
+function fitPresenterFrame(host,frame){
+  const z=Math.min(host.clientWidth/1280,host.clientHeight/720);
+  frame.style.transform=`scale(${z})`;
+  frame.style.left=Math.max(0,(host.clientWidth-1280*z)/2)+'px';
+  frame.style.top=Math.max(0,(host.clientHeight-720*z)/2)+'px';
+}
+function paintPresenter(){
+  if(!IN_PRESENTER)return;
+  const current=document.getElementById('pv-current'),next=document.getElementById('pv-next');
+  if(!current||!next)return;
+  current.innerHTML='';next.innerHTML='';
+  const cf=document.createElement('div');cf.className='pv-frame';cf.appendChild(cloneForPresenter(slides[presenterIndex]));current.appendChild(cf);
+  fitPresenterFrame(current,cf);
+  if(presenterIndex+1<slides.length){
+    const nf=document.createElement('div');nf.className='pv-frame';nf.appendChild(cloneForPresenter(slides[presenterIndex+1]));next.appendChild(nf);
+    fitPresenterFrame(next,nf);
+  }else next.innerHTML='<div class="pv-next-empty">end of deck</div>';
+  document.getElementById('pv-note-body').innerHTML=notesOf(slides[presenterIndex]);
+  document.getElementById('pv-page').textContent=`${presenterIndex+1} / ${slides.length}`;
+  document.getElementById('pv-prev').disabled=presenterIndex===0;
+  document.getElementById('pv-next-btn').disabled=presenterIndex===slides.length-1;
+  document.title=`[Presenter view] ${presenterIndex+1}/${slides.length}`;
+}
+function buildPresenter(){
+  document.body.dataset.view='presenter';
+  const pv=document.createElement('div');pv.className='pv';
+  pv.innerHTML='<div class="pv-current" id="pv-current"></div><div class="pv-next" id="pv-next"></div><div class="pv-note"><div class="pv-note-body" id="pv-note-body"></div></div><div class="pv-info"><button id="pv-prev" title="Previous">‹</button><button class="pv-page" id="pv-page"></button><button id="pv-next-btn" title="Next">›</button><span class="pv-clock" id="pv-clock"></span><span class="pv-timer" id="pv-timer" title="Click to reset the timer">0:00:00</span></div>';
+  document.body.appendChild(pv);
+  document.getElementById('pv-prev').addEventListener('click',()=>sendPresenterNav('prev'));
+  document.getElementById('pv-next-btn').addEventListener('click',()=>sendPresenterNav('next'));
+  document.getElementById('pv-timer').addEventListener('click',()=>timerStart=Date.now());
+  const tick=()=>{
+    const now=new Date();
+    document.getElementById('pv-clock').textContent=now.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+    const s=Math.floor((Date.now()-timerStart)/1000),pad=v=>String(v).padStart(2,'0');
+    document.getElementById('pv-timer').textContent=Math.floor(s/3600)+':'+pad(Math.floor(s/60)%60)+':'+pad(s%60);
+  };
+  tick();pvTimer=setInterval(tick,1000);
+  addEventListener('resize',()=>{paintPresenter()});
+  paintPresenter();
+}
+function presenterUrl(){
+  const p=new URLSearchParams(location.search);p.set('view','presenter');p.set('sync',SYNC_KEY);
+  return location.pathname+'?'+p.toString();
+}
+function openPresenter(){
+  if(presentWin&&!presentWin.closed){presentWin.focus();return}
+  const w=Math.max(Math.floor(innerWidth*.85),640),h=Math.max(Math.floor(innerHeight*.85),360);
+  presentWin=window.open(presenterUrl(),'deck-presenter-'+SYNC_KEY,'width='+w+',height='+h+',menubar=no,toolbar=no');
+  if(presentWin){timerStart=Date.now();setTimeout(publish,400)}
+}
+function sendPresenterNav(action){
+  if(window.opener&&!window.opener.closed)window.opener.postMessage({type:'nav',action},'*');
+  else{presenterIndex=Math.max(0,Math.min(slides.length-1,presenterIndex+(action==='next'?1:-1)));paintPresenter()}
+}
+
+addEventListener('keydown',e=>{
+  const tag=e.target.tagName;
+  if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+  if((tag==='BUTTON'||tag==='A')&&(e.key===' '||e.key==='Enter'))return;
+  const k=e.key;
+  oscShow();
+  if(presenterMode){
+    if(k==='ArrowRight'||k===' '||k==='PageDown')sendPresenterNav('next');
+    else if(k==='ArrowLeft'||k==='PageUp')sendPresenterNav('prev');
+    else return;
+    e.preventDefault();return;
+  }
+  if(k==='ArrowRight'||k===' '||k==='PageDown')go(i+1);
+  else if(k==='ArrowLeft'||k==='PageUp')go(i-1);
+  else if(k==='Home')go(0);
+  else if(k==='End')go(slides.length-1);
+  else if(k==='Escape'&&overviewOn)toggleOverview(false);
+  else if(k==='Escape'&&closeWallPhoto()){}
+  else if(k==='Escape'&&notesOpen){notesOpen=false;panel.classList.remove('open')}
+  else if(k==='s'||k==='S'){
+    notesOpen=!notesOpen;panel.classList.toggle('open',notesOpen);if(notesOpen)showNotes();
+  }else if(k==='f'||k==='F')toggleFullscreen();
+  else if(k==='o'||k==='O')toggleOverview();
+  else if(k==='p'||k==='P')openPresenter();
+  else return;
+  e.preventDefault();
+});
+addEventListener('mousemove',oscShow);
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10)-1;if(Number.isInteger(n)&&n!==i)go(n)});
+document.addEventListener('click',e=>{
+  if(presenterMode||e.target.closest('a,button,#notes-panel,.route-menu,.wall-focus,.overview,.screenpick,.pv'))return;
+  go(e.clientX<innerWidth/3?i-1:i+1);
+});
+let touchX=0;
+addEventListener('touchstart',e=>{touchX=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{
+  if(presenterMode)return;
+  const d=touchX-e.changedTouches[0].clientX;
+  if(Math.abs(d)>50)go(d>0?i+1:i-1);
+},{passive:true});
+function fit(){
+  const z=Math.min(innerWidth/1280,innerHeight/720)*.96;
+  slides.forEach(el=>{el.style.transform=`scale(${z})`});
+}
+addEventListener('resize',()=>{fit();if(overviewOn)layoutOverview();if(IN_PRESENTER&&document.getElementById('pv-current'))paintPresenter()});
+fit();
+if(osc&&!IN_PRESENTER){
+  osc.addEventListener('click',e=>{
+    const btn=e.target.closest('[data-osc]');
+    if(!btn)return;
+    btn.blur();
+    const kind=btn.dataset.osc;
+    if(kind==='next')go(i+1);
+    else if(kind==='prev')go(i-1);
+    else if(kind==='fullscreen')toggleFullscreen();
+    else if(kind==='overview')toggleOverview();
+    else if(kind==='present')presentOnScreen();
+    else if(kind==='presenter')openPresenter();
+  });
+  osc.addEventListener('focusin',oscShow);
+}
+const start=parseInt(location.hash.slice(1),10)-1;
+if(start>0){slides[0].classList.remove('active');i=Math.min(start,slides.length-1);slides[i].classList.add('active')}
+presenterIndex=i;
+if(IN_PRESENTER){
+  buildPresenter();
+  try{const raw=localStorage.getItem(SYNC_STORE);if(raw)readState(raw)}catch(e){}
+}else{
+  oscState();oscShow();syncFullscreenBtn();
+}
+updateChrome();
+</script>
+</body>
+</html>
