@@ -6,7 +6,7 @@ Nizar Akbar Meilani (System Engineer, DomaiNesia) and Muhammad Khoirul Ihsan (Co
 
 CFP deadlines and research clocks are separate. Build a board, keep unfinished topics on the wishlist, submit only when the topic is ready, and reuse one finished topic across conferences.
 
-- Deck: https://nizarakbarm.github.io/pyjo-10-year-anniversary/ (`slides.html`)
+- Deck: https://nizarakbarm.github.io/pyjo-10-year-anniversary-v2/ (`slides.html`)
 - Ihsan at PyCon JP 2026: [On the movements of the Exoplanet](https://2026.pycon.jp/en/talks/XTSSMH)
 
 ## Layout
