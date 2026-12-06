@@ -41,7 +41,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
 </div>
 <div class="overview" aria-hidden="true"><div class="ov-grid" id="ov-grid"></div></div>
 <nav class="route-menu" aria-label="Lompat ke bagian">
-<a href="#2" data-go="2">Board</a><a href="#3" data-go="3">Method</a><a href="#10" data-go="10">Proof</a><a href="#16" data-go="16">Memories</a><a href="#20" data-go="20">Q&amp;A</a>
+<a href="#2" data-go="2">Board</a><a href="#3" data-go="3">Method</a><a href="#10" data-go="10">Proof</a><a href="#16" data-go="16">Memories</a><a href="#23" data-go="23">Q&amp;A</a>
 </nav>
 <section class="slide center dark active" data-notes="<p><b>Nizar · blok 1 · 3 menit untuk slide 1–2.</b></p><p>Buka dengan tesis: deadline CFP dan jam riset adalah dua benda berbeda. Jangan biarkan tanggal memilih topik.</p><p>Ihsan accepted PyCon JP 2026 sambil mengerjakan skripsi S1; Nizar membawa arc panjang PyCon APAC/HK/ID/TW/HK.</p><p class='cue'>Klik Board di menu atas jika ingin langsung memperlihatkan artefak.</p>">
   <span class="city">馬尼拉 · 香港 · 台灣 · 広島</span>
@@ -55,7 +55,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
     <div class="title-cities"><div><b>馬尼拉</b><span>Manila</span></div><div><b>香港</b><span>Hong Kong</span></div><div><b>台灣</b><span>Taiwan</span></div><div><b>広島</b><span>Hiroshima</span></div></div>
   </div>
 </section>
-
 <section class="slide" data-notes="<p><b>Nizar · board artefak.</b></p><p>Ini bukan daftar pencapaian. Ini contoh satu board yang menyimpan event, topik, dan status dalam satu tempat.</p><p>Klik setiap baris. Kolom board lengkap: event, CFP close, notify, event date, travel est, topic status, result.</p><p class='cue'>Handover: Ihsan, kenapa risetmu tidak menunggu satu deadline?</p>">
   <span class="city">香港</span><div class="kicker">Artefak 1 · CFP board</div>
   <h2>Semua CFP. Satu board.</h2>
@@ -78,7 +77,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="detail-strip" id="board-hk26" data-panel="board" hidden><b>PyCon Hong Kong 2026</b><p>Submitted 16 May; CFP closed 20 June. Dataset sama, penekanan decision table.</p></div>
   <p class="caption-note mono">event | CFP close | notify | event date | travel est | topic status | result</p>
 </section>
-
 <section class="slide river" data-state="open" data-notes="<p><b>Ihsan · blok 2 · 4 menit untuk slide 3–7.</b></p><p>Tekan ‘Lewati deadline’. CFP boleh tutup; riset tidak ikut berhenti.</p><p>Deadline berguna untuk memilih kapan submit, bukan untuk memilih apa yang harus buru-buru dikarang.</p>">
   <span class="city">台灣</span><div class="kicker">Rule 1</div>
   <h2>Deadline clock ≠ research clock.</h2>
@@ -90,7 +88,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="panel amber" data-state-text="closed"><p class="big">CFP masuk wishlist.<br>Riset tetap berjalan.</p></div>
   <div class="button-row"><button class="btn" data-set="closed" data-state-group="clocks" aria-pressed="false">Lewati deadline</button><button class="btn" data-set="open" data-state-group="clocks" aria-pressed="true">Reset clock</button></div>
 </section>
-
 <section class="slide" data-notes="<p><b>Ihsan · dari lomba ke ide.</b></p><p>NASA International Space Apps Challenge 2025, Jakarta. Challenge: memvalidasi exoplanet dengan AI/ML.</p><p>Yang paling terbawa pulang adalah cara bertanya: membaca data astronomi, lalu berkonsultasi dengan Prof. Dr. Thomas Djamaluddin dan Dr. Emanuel Sungging Mumpuni dari BRIN.</p><p>Hasil: Jakarta’s Best Mission Concept &amp; Global Nominee.</p><p class='cue'>Lanjut: dari pengalaman lomba ke topik PyCon JP.</p>">
   <span class="city">台灣</span><div class="kicker">Ihsan · NASA Space Apps 2025</div>
   <h2>Yang saya pelajari dari lomba bisa jadi ide.</h2>
@@ -137,75 +134,28 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
     <p class="caption-note" style="margin:0"><b style="color:var(--accent)">PyCon JP 2026</b> · 21 Agustus · 15.30–16.00<br><i>On the movements of the Exoplanet</i></p>
   </div>
 </section>
-
-<section class="slide" style="gap:10px" data-notes="<p><b>Ihsan · data exoplanet.</b></p><p>Ini bukan ilustrasi: ini data Kepler-8b, KIC 6922244, cadence 60 detik, satu kuartal Kepler.</p><p>Tiga panel: flux mentah dengan tiga transit, BLS yang menemukan puncak di 3,52 hari, lalu light curve terlipat yang memperlihatkan bentuk dip.</p><p>Jembatan dari slide sebelumnya: AI/ML menyaring kandidat; transit photometry memvalidasi sinyalnya. Kedalaman dip sekitar 0,8%, periode 3,52 hari.</p><p class='cue'>30 detik; lanjut ke constraint skripsi.</p>">
-  <span class="city">台灣</span><div class="kicker">Ihsan · data, bukan klaim</div>
-  <h2>Sinyalnya kecil. Tapi terukur.</h2>
-  <p class="muted" style="margin-top:-2px;font-size:19px">Kepler-8b · KIC 6922244 · cadence 60 detik · satu kuartal Kepler.</p>
-  <div style="display:grid;grid-template-columns:1fr 40px 1fr;gap:10px;align-items:center">
-    <div class="panel mint" style="padding:7px 14px"><p style="font-size:17px"><b>AI/ML</b> menyaring kandidat</p></div>
-    <div style="text-align:center;color:var(--accent);font-size:24px">→</div>
-    <div class="panel amber" style="padding:7px 14px"><p style="font-size:17px"><b>Transit photometry</b> memvalidasi sinyal</p></div>
-  </div>
-  <div class="grid3" style="gap:16px;margin-top:2px;flex:1;min-height:0;align-content:start">
-    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
-      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-raw.png" width="1364" height="693" loading="lazy" alt="Kurva cahaya mentah Kepler-8b dengan tiga dip transit" style="width:100%;height:auto;display:block"></div>
-      <figcaption class="caption-note" style="font-size:14px"><b>1 · Flux mentah</b><br>tiga transit terlihat</figcaption>
-    </figure>
-    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
-      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-bls.png" width="1364" height="693" loading="lazy" alt="Periodogram BLS Kepler-8b dengan puncak di 3,52 hari" style="width:100%;height:auto;display:block"></div>
-      <figcaption class="caption-note" style="font-size:14px"><b>2 · BLS</b><br>puncak di 3,52 hari</figcaption>
-    </figure>
-    <figure style="display:flex;flex-direction:column;gap:6px;min-width:0">
-      <div style="border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 8px 2px"><img src="images/kepler8-fold.png" width="1364" height="693" loading="lazy" alt="Kurva cahaya Kepler-8b yang dilipat pada periode 3,52 hari" style="width:100%;height:auto;display:block"></div>
-      <figcaption class="caption-note" style="font-size:14px"><b>3 · Terlipat</b><br>bentuk transit</figcaption>
-    </figure>
-  </div>
-  <div class="panel mint" style="padding:9px 16px"><p style="font-size:19px"><b>Periode 3,52 hari</b> · kedalaman ~0,8% · sinyal yang sama, tiga cara melihat.</p></div>
-  <p class="caption-note" style="font-size:14px">Data: Kepler Q02, cadence 60 detik · Lightkurve · NASA Exoplanet Archive/MAST.</p>
-</section>
-
-<section class="slide river" data-notes="<p><b>Ihsan · constraint, bukan alasan.</b></p><p>Skripsi S1 berjalan sepanjang 2025–2026. Riset exoplanet juga berjalan di lane yang sama.</p><p>Hackathon Oktober 2025, riset dan konsultasi BRIN, CFP, lalu PyCon JP 21 Agustus 2026. Tidak ada jeda ajaib di antara titik-titik itu.</p><p>Yang berubah bukan jumlah waktu; yang berubah adalah satu topik yang terus dipakai.</p><p class='cue'>Handover: Nizar, apa yang terjadi kalau deadline datang sebelum riset siap?</p>">
-  <span class="city">台灣</span><div class="kicker">Ihsan · dua lane, satu orang</div>
-  <h2>Skripsi jalan. Riset jalan.</h2>
-  <p class="muted" style="margin-top:-2px">Bukan punya lebih banyak waktu. Punya satu topik yang tidak berhenti.</p>
-  <div style="display:flex;flex-direction:column;gap:18px;margin-top:18px;flex:1;min-height:0">
-    <div style="display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:center">
-      <p style="font-size:18px;font-weight:700">Skripsi S1</p>
-      <div style="position:relative;height:54px;background:#dcece6;border-radius:8px;display:flex;align-items:center;padding:0 18px">
-        <span style="font-size:15px;font-weight:650;color:#155f4f">proposal · analisis · sidang — berjalan sepanjang 2025–2026</span>
-      </div>
+<section class="slide river" data-notes="<p><b>Ihsan · dari kompetisi ke ide talk.</b></p><p>Setelah kompetisi, ide ini terasa layak dibawa ke panggung: menarik, masih niche, dan belum banyak yang tahu Python bisa melakukan ini.</p><p>Karena itu tidak perlu proyek atau talk yang terlalu advanced. Learning curve-nya tidak ekstrem, dan hasilnya mudah dijelaskan.</p><p class='cue'>20 detik; lanjut ke cara menghitung light curve.</p>">
+  <span class="city">台灣</span>
+  <div class="kicker">Ihsan · dari kompetisi ke ide talk</div>
+  <h2>Setelah kompetisi, ide ini muncul.</h2>
+  <div style="display:grid;grid-template-columns:1fr 1.08fr;gap:28px;align-items:center;flex:1;min-height:0;margin-top:6px">
+    <div>
+      <p style="font-size:20px;line-height:1.5">Saya pikir ini bisa jadi ide talk yang bagus: menarik, dan belum banyak yang tahu Python bisa melakukan ini.</p>
+      <p style="font-size:20px;line-height:1.5;margin-top:14px">Masih niche — jadi tidak perlu proyek atau talk yang terlalu advanced. Learning curve-nya tidak ekstrem, dan hasilnya mudah dijelaskan.</p>
+      <div class="panel mint" style="margin-top:18px;padding:12px 18px"><p style="font-size:18px"><b>Bukan demo rumit.</b> Satu ide yang jelas, satu cerita yang bisa diikuti.</p></div>
     </div>
-    <div style="display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:start">
-      <p style="font-size:18px;font-weight:700;padding-top:18px">Riset exoplanet</p>
-      <div style="position:relative;padding-top:18px">
-        <div style="position:absolute;left:6%;right:6%;top:24px;height:3px;background:var(--line)"></div>
-        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative">
-          <div style="text-align:center">
-            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
-            <p style="font-size:15px"><b>Okt 2025</b><br>Space Apps Jakarta</p>
-          </div>
-          <div style="text-align:center">
-            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
-            <p style="font-size:15px"><b>2025–2026</b><br>riset + konsultasi BRIN</p>
-          </div>
-          <div style="text-align:center">
-            <div style="width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 8px;position:relative;z-index:1"></div>
-            <p style="font-size:15px"><b>2026</b><br>CFP PyCon JP</p>
-          </div>
-          <div style="text-align:center">
-            <div style="width:14px;height:14px;border-radius:50%;background:var(--good);margin:0 auto 8px;position:relative;z-index:1"></div>
-            <p style="font-size:15px"><b>21 Agu 2026</b><br>PyCon JP talk</p>
-          </div>
-        </div>
-      </div>
-    </div>
+    <figure style="margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(21,35,46,.08)">
+      <img src="images/pdf-p08.png" width="2880" height="1620" alt="Halaman 8: How Python can help me discover Exoplanets?" style="width:100%;height:auto;display:block">
+      <figcaption class="caption-note" style="padding:8px 12px;font-size:13px">Halaman 8 · How Python can help me discover Exoplanets?</figcaption>
+    </figure>
   </div>
-  <div class="panel mint" style="padding:11px 16px;margin-top:8px"><p style="font-size:20px"><b>Constraint-nya nyata.</b> Yang berubah: riset tidak menunggu waktu luang yang besar.</p></div>
-  <p class="caption-note">Dua lane berjalan paralel; topik yang sama dipakai di lomba, riset, CFP, dan panggung.</p>
 </section>
-
-<section class="slide" data-state="ready" data-notes="<p><b>Nizar · blok 3 · 3 menit untuk slide 6–7.</b></p><p>Minta ruangan memilih: ready atau belum ready. Klik cabangnya.</p><p>Ready berarti cukup selesai untuk dipertanggungjawabkan, bukan paling canggih.</p>">
+<section class="slide" data-notes="<p><b>Ihsan · cara menghitung light curve.</b></p><p>Halaman 17: flux dihitung dari jumlah piksel di dalam aperture mask, dikurangi background di luar mask. Tunjukkan bahwa ini bukan kotak hitam: ada formula, ada pixel file, ada mask.</p><p>Klik tombol untuk membuka halaman penuh. Cue: 25 detik; lanjut ke readiness gate.</p>" style="padding:0;background:#fff;position:relative;overflow:hidden">
+  <img src="images/pdf-p17.png" width="2880" height="1620" alt="Halaman 17: How are Lightcurves calculated?" style="width:100%;height:100%;object-fit:cover;display:block">
+  <div style="position:absolute;left:50%;top:20px;transform:translateX(-50%);background:rgba(11,24,34,.9);color:#fff;padding:8px 18px;border-radius:999px;font-size:15px;letter-spacing:.04em;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.2)">Ihsan · dari piksel ke light curve</div>
+  <a href="images/pdf-p17.png" target="_blank" rel="noopener" style="position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:11px 22px;border-radius:999px;box-shadow:0 6px 18px rgba(232,74,127,.35)">Buka halaman penuh ↗</a>
+</section>
+<section class="slide" data-state="ready" data-notes="<p><b>Nizar · blok 3 · 3 menit untuk slide 8–9.</b></p><p>Minta ruangan memilih: ready atau belum ready. Klik cabangnya.</p><p>Ready berarti cukup selesai untuk dipertanggungjawabkan, bukan paling canggih.</p>">
   <span class="city">台灣</span><div class="kicker">Readiness gate</div>
   <h2>Deadline tiba. Topikmu siap?</h2>
   <div class="gate">
@@ -215,7 +165,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <div class="button-row"><button class="btn" data-set="ready" data-state-group="gate" aria-pressed="true">Topik siap → submit</button><button class="btn" data-set="wishlist" data-state-group="gate" aria-pressed="false">Belum siap → wishlist</button></div>
 </section>
-
 <section class="slide gold" data-state="wishlist" data-notes="<p><b>Nizar · rule 2.</b></p><p>Wishlist bukan kuburan ide dan bukan kegagalan. Itu antrean dengan riset yang masih hidup.</p><p>Klik salah satu tahap untuk memindahkan highlight. Sebut trade-off: lebih sedikit submission per topik; cadence lebih lambat.</p>">
   <span class="city">台灣</span><div class="kicker">Rule 2</div>
   <h2>Wishlist is not failure.</h2>
@@ -227,8 +176,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <p class="big center-text">Yang didaur ulang bukan deadline-nya.<br><span class="good">Yang tumbuh adalah topiknya.</span></p>
 </section>
-
-<section class="slide" data-notes="<p><b>Ihsan · blok 4 · 4 menit untuk slide 9–11.</b></p><p>Ihsan buka tiga lensa: niche, unique point of view, measured. Klik satu per satu.</p><p>Handover ke Nizar di slide 10: dia mendemokan lensa “measured” dengan benchmark eBPF miliknya. Ihsan kembali di slide 11 untuk tes readiness.</p><p>Reviewer bosan pada topik generik, bukan pada topik yang pernah disubmit di tempat lain.</p>">
+<section class="slide" data-notes="<p><b>Ihsan · blok 4 · 4 menit untuk slide 10–12.</b></p><p>Tiga lensa: niche, unique point of view, measured. Klik satu per satu.</p><p>Reviewer bosan pada topik generik, bukan pada topik yang pernah disubmit di tempat lain.</p>">
   <span class="city">台灣</span><div class="kicker">Rule 3 · readiness</div>
   <h2>Bukan paling advanced.<br>Paling jelas bedanya.</h2>
   <div class="grid3">
@@ -240,8 +188,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="detail-strip lens-detail" id="lens-pov" data-panel="lens" hidden><p class="big">Jangan hanya membaca dokumentasi.</p><p>Bandingkan dua pipeline dari sisi orang yang harus memilihnya.</p></div>
   <div class="detail-strip lens-detail" id="lens-measured" data-panel="lens" hidden><p class="big">“Terasa lebih cepat” belum cukup.</p><p>Ukur start cost, CPU per event, syscall, lalu sebut batas instrumennya.</p></div>
 </section>
-
-<section class="slide river" data-notes="<p><b>Nizar · evidence.</b></p><p>Ini artefak Nizar, bukan artefak Ihsan. Ihsan sudah menunjukkan sisi “measured” lewat data exoplanet di slide 6; sekarang Nizar menunjukkan sisi yang sama di benchmark eBPF.</p><p>Ini niche + measured, bukan klaim framework paling canggih.</p><p>2M events, program dan trigger sama. BCC 288.0 G cycles; Python-BPF 219.5 G; Python-BPF 23.8% lebih rendah pada run ini.</p><p><b>Wajib:</b> ini CPU work, bukan latency atau throughput. Host vmnono 3 CPU, perf record -F 199 --call-graph dwarf. Detail ada di appendix.</p>">
+<section class="slide river" data-notes="<p><b>Ihsan · evidence.</b></p><p>Ini niche + measured, bukan klaim framework paling canggih.</p><p>2M events, program dan trigger sama. BCC 288.0 G cycles; Python-BPF 219.5 G; Python-BPF 23.8% lebih rendah pada run ini.</p><p><b>Wajib:</b> ini CPU work, bukan latency atau throughput. Host vmnono 3 CPU, perf record -F 199 --call-graph dwarf. Detail ada di appendix.</p>">
   <span class="city">広島</span><div class="kicker">Evidence · BCC vs Python-BPF</div>
   <h2>Yang belum ada bukan idenya.<br>Datanya.</h2>
   <div class="chart" role="img" aria-label="BCC 288.0 miliar cycles; Python-BPF 219.5 miliar cycles. Skala 0 sampai 300 miliar cycles.">
@@ -253,7 +200,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
     <p class="big"><span class="good">23.8% lebih sedikit CPU work</span><br>pada pengukuran ini.</p>
     <p class="small">2M <span class="mono">sys_enter_execve</span> events · same program · same trigger · <span class="mono">perf record</span><br><span class="warn">Bukan hasil latency. Bukan throughput.</span></p>
   </div>
-  <a class="inline-link small" href="#25" data-go="25">Lihat metode &amp; batas pengukuran · appendix</a>
+  <a class="inline-link small" href="#26" data-go="26">Lihat metode &amp; batas pengukuran · appendix</a>
 </section>
 <section class="slide" data-notes="<p><b>Ihsan · readiness test.</b></p><p>Ajak audience menguji topik mereka dalam 30 detik. Semua isi sudah terlihat; tombol hanya memindahkan fokus.</p><p>Fabricated topic = shallow talk. Biayanya bukan hanya rejection; topik bisa hangus karena pernah dibawakan dangkal.</p><p class='cue'>Handover: Nizar, satu topik selesai bisa dibawa ke mana saja?</p>">
   <span class="city">台灣</span><div class="kicker">Tes sebelum submit</div>
@@ -266,8 +213,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="panel red"><h3 class="warn">Fabricated topic = shallow talk.</h3><p>Cost: rejection + burned topic.</p></div>
   <p class="muted small">Belum “ya”? Simpan CFP di wishlist. Lanjutkan riset.</p>
 </section>
-
-<section class="slide dark" data-notes="<p><b>Nizar · blok 5 · 4 menit untuk slide 11–13.</b></p><p>Satu topik ready boleh disubmit ke setiap CFP yang terbuka. Jangan copy-paste abstract.</p><p>Klik TW dan HK: dataset tetap, lead dan penekanan audience berubah.</p><p>Disclose hanya jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>">
+<section class="slide dark" data-notes="<p><b>Nizar · blok 5 · 4 menit untuk slide 13–15.</b></p><p>Satu topik ready boleh disubmit ke setiap CFP yang terbuka. Jangan copy-paste abstract.</p><p>Klik TW dan HK: dataset tetap, lead dan penekanan audience berubah.</p><p>Disclose hanya jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>">
   <span class="city">香港 · 台灣</span><div class="kicker">Rule 4</div>
   <h2>One ready topic, many CFPs.</h2>
   <div class="route-map">
@@ -282,7 +228,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="detail-strip" id="route-hk" data-panel="route" hidden><h3>Lead: deployment choice</h3><p>Start cost, per-event CPU, syscall count → decision table.</p></div>
   <p class="small gold-text">Same data. Different lead. Never paste the same abstract.</p>
 </section>
-
 <section class="slide" data-notes="<p><b>Nizar · proof pair.</b></p><p>Ini bukti wishlist recycle menjadi acceptance: dataset sys_enter_execve yang sama masuk TW dan HK.</p><p>Yang berubah bukan angka agar terlihat baru. Yang berubah adalah cara membantu reviewer memahami relevansi untuk audience mereka.</p>">
   <span class="city">香港 · 台灣</span><div class="kicker">Proof pair · 2 acceptance</div>
   <h2>Satu dataset. Dua pintu masuk.</h2>
@@ -293,7 +238,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <p class="big center-text">Research tidak dibuat ulang.<br><span class="good">Abstract ditulis ulang.</span></p>
 </section>
-
 <section class="slide river" data-notes="<p><b>Nizar · long arc.</b></p><p>Klik setiap stop. Tekankan panjangnya arc: topik berkembang, bukan sekali jadi.</p><p>APAC 2024 WordPress; HK 2025 IPList to BPFRule; ID 2025 bpfilter + SafeLine; TW dan HK 2026 BCC vs Python-BPF.</p><p class='cue'>Handover ke memory block: sebelum masuk Q&amp;A, 3 menit untuk manusia di balik submission.</p>">
   <span class="city">香港 · 台灣</span><div class="kicker">The long arc</div>
   <h2>Bukan satu submission.<br>Satu garis panjang.</h2>
@@ -323,12 +267,10 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <div class="memory-caption"><h2>Breakfast. Small talk. Satu meja.</h2><p>PyCon APAC 2024 · pertemuan sebelum submission berikutnya.</p></div>
 </section>
-
 <section class="slide memory acceptance" data-notes="<p><b>HK 2025 · artefak acceptance.</b></p><p>Late-night dare, form dibuka saat timer hampir habis, submit dalam panic. Acceptance ini datang setelahnya.</p><p>Jangan jadikan panic submit sebagai strategi; itu kontras dengan metode yang kita bawakan sekarang.</p>">
   <div class="memory-art"><img src="images/hk-2025-acceptance.png" width="2304" height="984" loading="lazy" alt="Email PyCon Hong Kong 2025 yang menyatakan proposal diterima"></div>
   <div class="memory-caption"><h2>Panic submit → accepted.</h2><p>PyCon Hong Kong 2025 · email yang mengubah malam.</p></div>
 </section>
-
 <section class="slide memory" data-notes="<p><b>PyCon ID 2025.</b></p><p>Python meets bpfilter and SafeLine: Low Cost HTTP Flood Filtering.</p><p>Pulang ke komunitas sendiri dengan topik yang masih satu garis dengan riset sebelumnya.</p>">
   <div class="memory-art">
     <svg viewBox="0 0 1280 590" role="img" aria-label="Ilustrasi Python, bpfilter, dan SafeLine untuk PyCon Indonesia 2025">
@@ -339,7 +281,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <div class="memory-caption"><h2>Python meets bpfilter &amp; SafeLine.</h2><p>Low Cost HTTP Flood Filtering · PyCon Indonesia 2025.</p></div>
 </section>
-
 <section class="slide memory" data-notes="<p><b>Memory wall · PyCon TW 2026 + PyCon HK 2026 · 14 foto.</b></p><p>Satu dinding untuk seluruh arsip. Klik satu foto untuk tampil penuh; X atau Backspace untuk kembali.</p><p>Sebut konteks besarnya saja, lalu biarkan foto yang bicara. Jangan baca 14 foto satu per satu.</p>">
   <div class="memory-art wall-art">
     <div class="wall-grid" aria-label="Dinding 14 foto kenangan PyCon TW 2026 dan PyCon HK 2026">
@@ -366,17 +307,46 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <div class="memory-caption"><h2>14 kenangan. Satu dinding.</h2><p>PyCon TW 2026 + PyCon HK 2026 · klik foto untuk tampil penuh.</p></div>
 </section>
-
-<section class="slide memory" data-notes="<p><b>Ihsan · PyCon JP 2026.</b></p><p><i>On the movements of the Exoplanet</i> · 21 Agustus, 15.30–16.00, 30 menit, Conference Office.</p><p>Dibawakan sambil mengerjakan skripsi S1 dan magang di MBZUAI. Skripsi jadi constraint nyata, bukan alasan untuk menunda riset atau submission.</p><p class='cue'>20 detik saja; lanjut ke Hong Kong.</p>">
-  <div class="memory-art"><img src="images/pycon-jp-2026-stage.jpg" width="1600" height="900" loading="lazy" alt="Muhammad Khoirul Ihsan berbicara di panggung PyCon JP 2026"></div>
-  <div class="memory-caption"><h2>On the movements of the Exoplanet</h2><p>PyCon JP 2026 · Muhammad Khoirul Ihsan · 21 Agustus, 15.30–16.00 · dibawakan di sela skripsi S1.</p></div>
+<section class="slide memory" data-notes="<p><b>Ihsan · memory wall Manila + Hiroshima · 17 foto.</b></p><p>Bendera kecil menandai lokasi: mn_ = Manila, Filipina; jp_ = Hiroshima, Jepang. Tidak ada deskripsi per foto; biarkan fotonya yang bicara.</p><p>Klik satu foto untuk tampil penuh; X atau Backspace untuk kembali. Sebut dua kota saja, jangan baca satu per satu.</p>">
+  <div class="memory-art wall-art">
+    <div class="wall-grid" style="grid-template-columns:repeat(6,1fr)" aria-label="Dinding foto kenangan Manila dan Hiroshima">
+      <button class="wall-item" data-wall="images/ihsan/jp_55578265201_5a9bf53fe6_o.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 01" aria-pressed="false" style="position:relative;grid-column:span 2"><img src="images/ihsan/jp_55578265201_5a9bf53fe6_o.jpg" width="1600" height="1067" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/mn_PXL_20250302_095230538.jpg" data-alt="Manila, Filipina" aria-label="Perbesar foto Manila 01" aria-pressed="false" style="position:relative"><img src="images/ihsan/mn_PXL_20250302_095230538.jpg" width="1600" height="1205" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#0038a8"/><rect y="8" width="24" height="8" fill="#ce1126"/><path d="M0 0 9.6 8 0 16Z" fill="#fff"/><circle cx="3.1" cy="8" r="1.35" fill="#fcd116"/><circle cx="1.2" cy="1.6" r=".55" fill="#fcd116"/><circle cx="1.2" cy="14.4" r=".55" fill="#fcd116"/><circle cx="7.4" cy="8" r=".55" fill="#fcd116"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_55578468579_d07f6b52b0_o.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 02" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_55578468579_d07f6b52b0_o.jpg" width="1600" height="1067" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/mn_PXL_20250303_083143742.jpg" data-alt="Manila, Filipina" aria-label="Perbesar foto Manila 02" aria-pressed="false" style="position:relative"><img src="images/ihsan/mn_PXL_20250303_083143742.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#0038a8"/><rect y="8" width="24" height="8" fill="#ce1126"/><path d="M0 0 9.6 8 0 16Z" fill="#fff"/><circle cx="3.1" cy="8" r="1.35" fill="#fcd116"/><circle cx="1.2" cy="1.6" r=".55" fill="#fcd116"/><circle cx="1.2" cy="14.4" r=".55" fill="#fcd116"/><circle cx="7.4" cy="8" r=".55" fill="#fcd116"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260822_093353532.MP.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 03" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260822_093353532.MP.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/mn_PXL_20250301_140330862.jpg" data-alt="Manila, Filipina" aria-label="Perbesar foto Manila 03" aria-pressed="false" style="position:relative"><img src="images/ihsan/mn_PXL_20250301_140330862.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#0038a8"/><rect y="8" width="24" height="8" fill="#ce1126"/><path d="M0 0 9.6 8 0 16Z" fill="#fff"/><circle cx="3.1" cy="8" r="1.35" fill="#fcd116"/><circle cx="1.2" cy="1.6" r=".55" fill="#fcd116"/><circle cx="1.2" cy="14.4" r=".55" fill="#fcd116"/><circle cx="7.4" cy="8" r=".55" fill="#fcd116"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_55578434609_4a64dc0fe1_o.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 04" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_55578434609_4a64dc0fe1_o.jpg" width="1600" height="1067" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/mn_PXL_20250302_094105818.jpg" data-alt="Manila, Filipina" aria-label="Perbesar foto Manila 04" aria-pressed="false" style="position:relative"><img src="images/ihsan/mn_PXL_20250302_094105818.jpg" width="1200" height="1600" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#0038a8"/><rect y="8" width="24" height="8" fill="#ce1126"/><path d="M0 0 9.6 8 0 16Z" fill="#fff"/><circle cx="3.1" cy="8" r="1.35" fill="#fcd116"/><circle cx="1.2" cy="1.6" r=".55" fill="#fcd116"/><circle cx="1.2" cy="14.4" r=".55" fill="#fcd116"/><circle cx="7.4" cy="8" r=".55" fill="#fcd116"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260822_093413450.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 05" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260822_093413450.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/mn_PXL_20250301_140346735.jpg" data-alt="Manila, Filipina" aria-label="Perbesar foto Manila 05" aria-pressed="false" style="position:relative"><img src="images/ihsan/mn_PXL_20250301_140346735.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#0038a8"/><rect y="8" width="24" height="8" fill="#ce1126"/><path d="M0 0 9.6 8 0 16Z" fill="#fff"/><circle cx="3.1" cy="8" r="1.35" fill="#fcd116"/><circle cx="1.2" cy="1.6" r=".55" fill="#fcd116"/><circle cx="1.2" cy="14.4" r=".55" fill="#fcd116"/><circle cx="7.4" cy="8" r=".55" fill="#fcd116"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_55578375908_351f6349ac_o.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 06" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_55578375908_351f6349ac_o.jpg" width="1600" height="1067" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260823_013457526.MP.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 07" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260823_013457526.MP.jpg" width="1600" height="1200" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_55578265316_1fdeb9f510_o.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 08" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_55578265316_1fdeb9f510_o.jpg" width="1067" height="1600" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260823_015306357.MP.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 09" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260823_015306357.MP.jpg" width="1600" height="1205" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260823_013939094.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 10" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260823_013939094.jpg" width="1205" height="1600" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260823_014007052.NIGHT.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 11" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260823_014007052.NIGHT.jpg" width="1200" height="1600" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+      <button class="wall-item" data-wall="images/ihsan/jp_PXL_20260822_080804791.RAW-01.MP.COVER.jpg" data-alt="Hiroshima, Jepang" aria-label="Perbesar foto Hiroshima 12" aria-pressed="false" style="position:relative"><img src="images/ihsan/jp_PXL_20260822_080804791.RAW-01.MP.COVER.jpg" width="1205" height="1600" alt="" loading="lazy"><span aria-hidden="true" style="position:absolute;left:7px;top:7px;width:24px;height:16px;border-radius:2px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.85);line-height:0;pointer-events:none"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.6" fill="#bc002d"/></svg></span></button>
+    </div>
+    <div class="wall-focus" hidden tabindex="-1">
+      <img src="images/ihsan/jp_55578265201_5a9bf53fe6_o.jpg" width="1600" height="1067" alt="Foto kenangan">
+      <p class="wall-caption">Hiroshima, Jepang · 17 foto total.</p>
+      <p class="wall-key">X / Backspace · tutup foto</p>
+    </div>
+  </div>
+  <div class="memory-caption"><h2>Dua kota. Satu dinding.</h2><p>Manila, Filipina + Hiroshima, Jepang · klik foto untuk tampil penuh.</p></div>
 </section>
-
+<section class="slide memory" data-notes="<p><b>Ihsan · PyCon JP 2026.</b></p><p><i>On the movements of the Exoplanet</i> · 21 Agustus, 15.30–16.00, 30 menit, Conference Office.</p><p>Accepted sambil mengerjakan skripsi S1. Ini bukti student constraint bukan alasan menunda riset atau submission.</p><p class='cue'>20 detik saja; lanjut ke Hong Kong.</p>">
+  <div class="memory-art">
+    <img src="images/pdf-p01.png" width="2880" height="1620" alt="On the movements of the Exoplanet — halaman judul talk PyCon JP 2026">
+  </div>
+  <div class="memory-caption"><h2>On the movements of the Exoplanet</h2><p>PyCon JP 2026 · Muhammad Khoirul Ihsan · accepted sambil menyelesaikan skripsi.</p></div>
+</section>
 <section class="slide memory session" data-notes="<p><b>PyCon HK 2026 · accepted session.</b></p><p>Satu dataset kembali masuk, kali ini dengan decision table yang lebih tajam.</p><p class='cue'>Setelah slide ini, moderator ambil alih untuk warm-up dan hot seat.</p>">
   <div class="memory-art"><img src="images/hk-2026-session.png" width="966" height="648" loading="lazy" alt="Kartu jadwal sesi Nizar Akbar Meilani di PyCon Hong Kong 2026, Python eBPF BCC versus Python-BPF, pukul 13.50"></div>
   <div class="memory-caption"><h2>One topic. Another Hong Kong.</h2><p>PyCon Hong Kong 2026 · 30 minutes · accepted.</p></div>
 </section>
-<section class="slide gold" data-notes="<p><b>Moderated Q&amp;A · 8 menit.</b></p><p>Warm-up: ‘How many of you submitted a CFP this year?’ Angkat tangan, lalu work the room.</p><p>Hot seat: pertanyaan sama ke dua pembicara, back to back. Jika floor diam, klik prompt.</p><p>Primary answerer: 1 Nizar; 2 Ihsan; 3 Nizar; 4 Ihsan; 5 Nizar; 6 Ihsan; 7 dan 8 both.</p><p>Semua pertanyaan tercetak di appendix slide 25.</p>">
+<section class="slide gold" data-notes="<p><b>Moderated Q&amp;A · 8 menit.</b></p><p>Warm-up: ‘How many of you submitted a CFP this year?’ Angkat tangan, lalu work the room.</p><p>Hot seat: pertanyaan sama ke dua pembicara, back to back. Jika floor diam, klik prompt.</p><p>Primary answerer: 1 Nizar; 2 Ihsan; 3 Nizar; 4 Ihsan; 5 Nizar; 6 Ihsan; 7 dan 8 both.</p><p>Semua pertanyaan tercetak di appendix slide 28.</p>">
   <span class="city">広島</span><div class="kicker">Moderated Q&amp;A · hot seat</div>
   <h2>Siapa yang submit CFP tahun ini?</h2>
   <p class="small muted">Jika floor diam, pilih satu prompt. Satu pertanyaan → dua jawaban → contrast.</p>
@@ -392,16 +362,14 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="panel question-box" id="qa-6" data-panel="qa" hidden><h3>“You said niche and unique. Give the test: how do I check my topic before submitting?”</h3></div>
   <div class="panel question-box" id="qa-7" data-panel="qa" hidden><h3>“Nizar — what should Ihsan not copy from you? Ihsan — what does Nizar still get wrong?”</h3></div>
   <div class="panel question-box" id="qa-8" data-panel="qa" hidden><h3>“PyJo is ten years old. What should this community change so more of you submit?”</h3></div>
-  <a class="inline-link small" href="#27" data-go="27">Buka semua planted questions · appendix</a>
+  <a class="inline-link small" href="#28" data-go="28">Buka semua planted questions · appendix</a>
 </section>
-
 <section class="slide editorial dark" data-notes="<p><b>Open floor · both · 3 menit.</b></p><p>Ajak audience menyebut topik atau wishlist mereka. Dengarkan, lalu bantu pilih langkah readiness berikutnya.</p><p>Tutup dengan tiga kata kerja: selesaikan riset, pilih CFP, submit saat siap.</p>">
   <span class="city">広島</span><div class="kicker">Open floor</div>
   <h2>Apa yang ada di<br><span class="gold-text">CFP wishlist-mu?</span></h2>
   <p class="takeaway">Selesaikan risetnya.<br>Pilih CFP-nya.<br><span class="good">Submit saat siap.</span></p>
   <p class="muted">Satu topik unik yang selesai bisa menempuh banyak rute.</p>
 </section>
-
 <section class="slide" data-notes="<p><b>Appendix · CFP board.</b></p><p>Gunakan saat audience bertanya cara memulai board. Satu baris per event; update topic status tanpa menghapus wishlist.</p><p>Contoh tanggal yang tersedia: HK 2026 submitted 16 May, CFP close 20 June 2026 23.59 HKT.</p>">
   <span class="city">Appendix · 01</span><p class="appendix-tag">Jump-to dari Board / Q&amp;A</p>
   <h2>Board yang bisa dipelihara.</h2>
@@ -415,7 +383,6 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <p class="caption-note">Review wishlist tiap kuartal. Jika orang lain publish lebih dulu, tajamkan POV atau ganti rute.</p>
   <a class="inline-link small" href="#2" data-go="2">← Kembali ke board</a>
 </section>
-
 <section class="slide river" data-notes="<p><b>Appendix · benchmark scope.</b></p><p>Jangan biarkan angka 23.8% lolos tanpa konteks.</p><p>perf record mengukur on-CPU work, tidak menghitung blocked time. Run fork-bound; wall time ditentukan trigger. Profiler juga menambah overhead.</p><p>Klaim yang aman: pada run ini Python-BPF menggunakan 23.8% lebih sedikit PMU cycles daripada BCC.</p>">
   <span class="city">Appendix · 02</span><p class="appendix-tag">Jump-to dari Evidence</p>
   <h2>Angka yang sama.<br>Batas yang jelas.</h2>
@@ -425,9 +392,8 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   </div>
   <div class="panel red"><h3 class="warn">Jangan simpulkan latency / throughput.</h3><p class="small">Cycles hanya terakumulasi saat on-CPU. Blocked time tidak terlihat. Trigger sequential <span class="mono">fork → exec → wait</span> membuat wall time fork-bound.</p></div>
   <p class="caption-note">Sumber: BCC vs Python-BPF sys_enter_execve with_map under perf record, flamegraphs, vmnono.</p>
-  <a class="inline-link small" href="#10" data-go="10">← Kembali ke evidence</a>
+  <a class="inline-link small" href="#11" data-go="11">← Kembali ke evidence</a>
 </section>
-
 <section class="slide gold" data-notes="<p><b>Appendix · abstract craft.</b></p><p>Resubmission bukan masalah. Abstract generik adalah masalah.</p><p>Untuk tiga reviewer, pertahankan dataset dan angka. Ubah lead, audience relevance, dan keputusan yang bisa diambil attendee.</p><p>Disclosure hanya jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>">
   <span class="city">Appendix · 03</span><p class="appendix-tag">Jump-to dari Rule 4 / Q&amp;A</p>
   <h2>Tiga reviewer. Tiga alasan peduli.</h2>
@@ -439,9 +405,8 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
   <div class="detail-strip"><h3>Tes abstract</h3><p>Setelah membaca paragraf pertama, reviewer bisa menjawab: <b>“Kenapa talk ini cocok untuk audience kami?”</b></p></div>
   <p class="big">Re-submit topiknya.<br><span class="warn">Jangan copy-paste abstract-nya.</span></p>
   <p class="caption-note">Disclose jika dua CFP dari organisasi yang sama terbuka bersamaan.</p>
-  <a class="inline-link small" href="#12" data-go="12">← Kembali ke Rule 4</a>
+  <a class="inline-link small" href="#13" data-go="13">← Kembali ke Rule 4</a>
 </section>
-
 <section class="slide" data-notes="<p><b>Appendix · semua planted questions.</b></p><p>Jangan tanya jumlah submission, ‘where do I start’, atau ‘is resubmitting okay’; deck sudah menjawabnya.</p><p>Hot seat: satu pertanyaan untuk dua pembicara, jawaban back to back. Jangan dua suara bersamaan.</p>">
   <span class="city">Appendix · 04</span><p class="appendix-tag">Moderator card</p>
   <h2>8 pertanyaan. Tanpa résumé answer.</h2>
@@ -456,51 +421,7 @@ body[data-view=presenter]{background:#111;overflow:hidden}body[data-view=present
     <li>“PyJo is ten years old. What should this community change so more of you submit?”</li>
   </ol>
   <div class="panel amber"><p><b>Fallback:</b> 2 seeded questions dari pembicara → planted list → open floor.</p></div>
-  <a class="inline-link small" href="#22" data-go="22">← Kembali ke hot seat</a>
-</section>
-
-<section class="slide dark" style="gap:10px" data-notes="<p><b>Appendix · Lightkurve walkthrough.</b></p><p>Buka hanya jika audience Q&amp;A bertanya ‘bagaimana sebenarnya caranya?’.</p><p>Lima baris: flatten untuk membuang tren lambat, to_periodogram dengan BLS untuk mencari periode, fold pada periode terbaik, bin untuk mengurangi noise, lalu baca kedalaman transit.</p><p>Angka di slide ini berasal dari notebook Kepler-8b yang sama dengan slide 6.</p>">
-  <span class="city">Appendix · 05</span><p class="appendix-tag">Jump-to dari data exoplanet</p>
-  <h2>Lima baris. Satu planet.</h2>
-  <div class="schema" style="font-size:16px;line-height:1.5;margin-top:4px;padding:16px 20px">lc = lk.search_lightcurve("KIC 6922244", mission="Kepler").download()<br>
-lc = lc.remove_nans().normalize()<br>
-flat = lc.flatten(window_length=401, polyorder=2)<br>
-bls = flat.to_periodogram(method="bls")  <span style="color:#93a4bb"># puncak → 3,52 hari</span><br>
-folded = flat.fold(period=bls.period_at_max_power)<br>
-binned = folded.bin(n_bins=160); binned.plot()</div>
-  <div style="display:flex;align-items:center;gap:10px;margin-top:12px;font-size:17px;flex-wrap:wrap">
-    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>flatten</b> · buang tren lambat</span>
-    <span style="color:var(--accent)">→</span>
-    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>BLS</b> · cari periode</span>
-    <span style="color:var(--accent)">→</span>
-    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>fold</b> · lipat ke satu fase</span>
-    <span style="color:var(--accent)">→</span>
-    <span style="border:1px solid #52656e;border-radius:999px;padding:5px 13px"><b>bin</b> · redam noise</span>
-  </div>
-  <div class="grid3" style="margin-top:14px;gap:14px">
-    <div class="panel"><h3>flatten()</h3><p class="small muted">Buang tren instrumen dan variabilitas bintang yang lambat.</p></div>
-    <div class="panel mint"><h3>BLS</h3><p class="small muted">Uji banyak periode; puncak tertinggi = transit paling konsisten.</p></div>
-    <div class="panel amber"><h3>fold() · bin()</h3><p class="small muted">Lipat semua siklus ke satu fase, lalu rata-ratakan untuk meredam noise.</p></div>
-  </div>
-  <div class="detail-strip"><b>Hasil Kepler-8b</b><p>Periode 3,52 hari · kedalaman ~0,8% · bentuk dip yang sama dengan slide 6.</p></div>
-  <p class="caption-note">Notebook dan slide asli ada di materi talk <i>On the movements of the Exoplanet</i>.</p>
-  <a class="inline-link small" href="#6" data-go="6">← Kembali ke data exoplanet</a>
-</section>
-
-<section class="slide dark" style="gap:12px" data-notes="<p><b>Appendix · konsep transit photometry.</b></p><p>Dipakai kalau audience bertanya dari nol: sebenarnya apa yang kita ukur?</p><p>Bintang bercahaya stabil. Saat planet melintas di depan bintang, sebagian cahaya tertutup dan flux turun membentuk dip.</p><p>Jarak antar-dip memberi periode orbit; kedalaman dip memberi perkiraan ukuran planet; durasi memberi informasi lintasan.</p>">
-  <span class="city">Appendix · 06</span><p class="appendix-tag">Konsep · transit photometry</p>
-  <h2>Kenapa cahaya meredup?</h2>
-  <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;border:1px solid #40515a;border-radius:8px;overflow:hidden;background:#0b1822">
-    <svg viewBox="0 0 1280 590" width="1280" height="590" role="img" aria-label="Ilustrasi kurva cahaya transit exoplanet dan planet melintas di depan bintang" style="width:100%;height:100%">
-      <rect width="1280" height="590" fill="#0b1822"/><g fill="#d9e6ea"><circle cx="120" cy="90" r="2"/><circle cx="230" cy="180" r="3"/><circle cx="360" cy="70" r="2"/><circle cx="500" cy="145" r="2"/><circle cx="720" cy="80" r="3"/><circle cx="890" cy="140" r="2"/><circle cx="1100" cy="65" r="3"/><circle cx="1180" cy="210" r="2"/><circle cx="990" cy="240" r="2"/><circle cx="160" cy="280" r="2"/></g>
-      <circle cx="300" cy="230" r="118" fill="#f2b84b"/><circle cx="300" cy="230" r="154" fill="none" stroke="#f2b84b" stroke-width="2" opacity=".35"/><circle cx="390" cy="185" r="27" fill="#15232e"/>
-      <path d="M560 330 H660 C720 330 735 350 760 385 C785 420 805 440 850 440 C895 440 915 420 940 385 C965 350 980 330 1040 330 H1160" fill="none" stroke="#e84a7f" stroke-width="8" stroke-linecap="round"/>
-      <path d="M560 330 H660 C720 330 735 350 760 385 C785 420 805 440 850 440 C895 440 915 420 940 385 C965 350 980 330 1040 330 H1160" fill="none" stroke="#f3f6f4" stroke-width="2" stroke-dasharray="6 10" opacity=".5"/>
-      <text x="560" y="285" fill="#b9c8cd" font-size="20" font-family="sans-serif">ilustrasi transit photometry</text><text x="560" y="500" fill="#f3f6f4" font-size="28" font-family="monospace">brightness ↓ saat planet lewat</text>
-    </svg>
-  </div>
-  <div class="detail-strip" style="background:#20323d;border-color:#40515a"><b>Planet lewat di depan bintang.</b> Sebagian cahaya tertutup, flux turun. Jarak antar-dip memberi periode; kedalaman dip memberi perkiraan ukuran planet.</div>
-  <a class="inline-link small" href="#6" data-go="6">← Kembali ke data exoplanet</a>
+  <a class="inline-link small" href="#23" data-go="23">← Kembali ke hot seat</a>
 </section>
 <div class="counter"></div>
 <div id="notes-panel" role="status" aria-live="polite"><b id="notes-num"></b><div id="notes-text"></div></div>
@@ -523,7 +444,7 @@ let notifyPresent=()=>{};
 function updateChrome(){
   counter.textContent=`${i+1} / ${slides.length}`;
   progress.style.width=(slides.length>1?i/(slides.length-1)*100:100)+'%';
-  const section=({14:1,3:2,4:2,5:2,6:2,8:3,9:3,10:3,11:3,15:4,16:4,17:4,18:4,19:4,21:5,23:6,25:6})[i]??0;
+  const section=routeLinks.reduce((s,a)=>{const n=Number(a.dataset.go);return n&&n<=i+1?n:s},0);
   routeLinks.forEach(a=>a.setAttribute('aria-current',String(Number(a.dataset.go)===section)));
   if(osc)oscState();
 }
@@ -565,19 +486,28 @@ document.querySelectorAll('.loop-node').forEach(btn=>btn.addEventListener('click
   slide.dataset.state=btn.dataset.step;
   slide.querySelectorAll('.loop-node').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
 }));
-const wallFocus=document.getElementById('wall-focus'),wallImage=document.getElementById('wall-image'),wallCaption=document.getElementById('wall-caption');
+const wallPlace=btn=>{
+  const file=(btn.dataset.wall||'').split('/').pop();
+  if(file.startsWith('mn_'))return 'Manila, Filipina';
+  if(file.startsWith('jp_'))return 'Hiroshima, Jepang';
+  return btn.dataset.alt||'Foto';
+};
 document.querySelectorAll('.wall-item').forEach(btn=>btn.addEventListener('click',()=>{
-  const thumb=btn.querySelector('img');
+  const wall=btn.closest('.wall-art');if(!wall)return;
+  const focus=wall.querySelector('.wall-focus');if(!focus)return;
+  const image=focus.querySelector('img'),caption=focus.querySelector('p'),thumb=btn.querySelector('img');
   document.querySelectorAll('.wall-item').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
-  wallImage.src=btn.dataset.wall;wallImage.alt=btn.dataset.alt;
-  wallImage.setAttribute('width',thumb.getAttribute('width'));wallImage.setAttribute('height',thumb.getAttribute('height'));
-  wallCaption.textContent=btn.dataset.alt+' · 14 foto total.';
-  wallFocus.hidden=false;wallFocus.focus();
+  image.src=btn.dataset.wall;image.alt=btn.dataset.alt;
+  if(thumb){image.setAttribute('width',thumb.getAttribute('width'));image.setAttribute('height',thumb.getAttribute('height'));}
+  if(caption)caption.textContent=wallPlace(btn)+' · '+wall.querySelectorAll('.wall-item').length+' foto total.';
+  focus.hidden=false;focus.focus();
 }));
 function closeWallPhoto(){
-  if(!wallFocus||wallFocus.hidden)return false;
-  const selected=document.querySelector('.wall-item[aria-pressed="true"]');
-  wallFocus.hidden=true;
+  const focus=[...document.querySelectorAll('.wall-focus')].find(f=>!f.hidden);
+  if(!focus)return false;
+  const wall=focus.closest('.wall-art');
+  const selected=wall?wall.querySelector('.wall-item[aria-pressed="true"]'):null;
+  focus.hidden=true;
   document.querySelectorAll('.wall-item').forEach(b=>b.setAttribute('aria-pressed','false'));
   selected?.focus();
   return true;
